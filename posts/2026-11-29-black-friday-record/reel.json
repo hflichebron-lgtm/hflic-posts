@@ -1,0 +1,206 @@
+{
+ "id": "black-friday-record",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Black Friday online sales hit a record $13.1 billion, up 11%, while store visits fell 2.2% (citing Adobe Analytics and PassBy via Reuters)",
+   "publisher": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/adobe-black-friday-online-13-1-billion-up-11-percent-november-28-2026",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "Follow-Up: Black Friday Online Sales Hit $13.1 Billion, Up 11.1%, Beating Adobe's Forecast (citing Reuters)",
+   "publisher": "GSM Global News",
+   "url": "https://gsmglobalnews.com/article/d20261128-adobebf2.html",
+   "date": "2026-11-28"
+  },
+  {
+   "title": "2026 Holiday Shopping Trends, Statistics & Actuals",
+   "publisher": "Adobe",
+   "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "Black Friday sets online spending record of $11.8B, Adobe says",
+   "publisher": "TechCrunch",
+   "url": "https://techcrunch.com/2025/11/29/black-friday-sets-online-spending-record-of-11-8b-adobe-says",
+   "date": "2025-11-29"
+  }
+ ],
+ "recheck": "",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Adobe data via Reuters",
+   "kicker": "Black Friday results",
+   "title": "A $13.1B day",
+   "highlight": "$13.1B",
+   "sub": "A new Black Friday record for online shopping.",
+   "sub_html": "A new Black Friday <b>record</b> for online shopping.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "On Black Friday, Americans spent thirteen point one billion dollars online.",
+     "show": "On Black Friday, Americans spent $13.1 billion online."
+    },
+    {
+     "voice": "michael",
+     "say": "That's up eleven percent from last year, and more than Adobe predicted.",
+     "show": "That's up 11% from last year, and more than Adobe predicted."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Black Friday online",
+   "items": [
+    [
+     "2025",
+     11.8,
+     "$11.8B"
+    ],
+    [
+     "2026 forecast",
+     12.9,
+     "$12.9B"
+    ],
+    [
+     "2026 actual",
+     13.1,
+     "$13.1B"
+    ]
+   ],
+   "max": 14,
+   "source": "Adobe Analytics",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Last year it was eleven point eight billion. Adobe expected twelve point nine.",
+     "show": "Last year it was $11.8 billion. Adobe expected $12.9 billion."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Store visits",
+   "value": 2.2,
+   "prefix": "",
+   "suffix": "%",
+   "decimals": 1,
+   "label": "fewer store visits",
+   "note": "Vs. last year (PassBy via Reuters)",
+   "cues": {
+    "value": "two"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Meanwhile, visits to stores fell two point two percent.",
+     "show": "Meanwhile, visits to stores fell 2.2%."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Cyber Monday forecast",
+   "value": 15.1,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "label": "expected in one day",
+   "note": "Would be the first $15B+ online day (Adobe)",
+   "cues": {
+    "value": "fifteen"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Next up is Cyber Monday. Adobe expects fifteen point one billion dollars.",
+     "show": "Next up is Cyber Monday. Adobe expects $15.1 billion."
+    },
+    {
+     "voice": "michael",
+     "say": "That would be the first day ever over fifteen billion.",
+     "show": "That would be the first day ever over $15 billion."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Buy now, pay later",
+   "value": 1.09,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 2,
+   "label": "of it via BNPL",
+   "note": "Up 5.3% from last year (Adobe forecast)",
+   "cues": {
+    "value": "one"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "And Adobe expects one point oh nine billion of it to be buy now, pay later.",
+     "show": "And Adobe expects $1.09 billion of it to be buy now, pay later."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "Shopping Monday?",
+   "numbered": true,
+   "items": [
+    "Set a budget",
+    "Compare prices",
+    "Pay in full if you can"
+   ],
+   "cues": {
+    "items": [
+     "budget",
+     "compare",
+     "full"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Shopping Cyber Monday? Set a budget, compare prices, and pay in full if you can.",
+     "show": "Shopping Cyber Monday? Set a budget, compare prices, and pay in full if you can."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Record spending. Your budget still decides.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: Adobe Analytics via Reuters; PassBy",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend with a full cart right now.",
+     "show": "And send this to the friend with a full cart right now."
+    }
+   ]
+  }
+ ]
+}

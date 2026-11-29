@@ -1,0 +1,87 @@
+{
+ "date": "2026-11-29",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "sole-prop-vs-llc",
+   "date": "2026-11-29",
+   "day": "Sunday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "Entrepreneurship",
+   "format": "Explainer",
+   "folder": "posts/2026-11-29-sole-prop-vs-llc",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "Texas SOS and IRS, 2026",
+     "kicker": "Starting a business",
+     "title": "Sole proprietor or LLC?",
+     "sub": "Two common ways to run a small business in Texas, and what each one costs."
+    },
+    {
+     "type": "text",
+     "heading": "Sole proprietorship",
+     "big": "No state filing",
+     "body": [
+      "Run a business by yourself, like detailing cars or tutoring, and you're a sole proprietor. No formal setup is needed.",
+      "Using a name other than your last name? File an assumed name certificate (DBA) with your county clerk."
+     ],
+     "source": "Texas Secretary of State"
+    },
+    {
+     "type": "text",
+     "heading": "LLC",
+     "big": "$300 to file",
+     "body": [
+      "A Texas LLC starts with a certificate of formation filed with the Secretary of State. The fee is $300.",
+      "Members' liability is generally limited to their investment. The organizer must be at least 18."
+     ],
+     "source": "Texas Secretary of State, revised Sept. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "Taxes",
+     "big": "15.3% either way",
+     "body": [
+      "A one-owner LLC is taxed like a sole proprietorship by default. Both report on Schedule C.",
+      "Net $400 or more and you owe self-employment tax: 15.3% (12.4% Social Security, 2.9% Medicare)."
+     ],
+     "source": "IRS Publication 3402; IRS, Nov. 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Start simple. Add an LLC when your business grows."
+    }
+   ],
+   "caption": "Starting a business in Texas? Two common setups:\n\nSole proprietorship: if you run a business by yourself, you already are one. No formal setup is needed. If you use a name other than your last name, file an assumed name certificate (DBA) with your county clerk.\n\nLLC: created by filing a certificate of formation with the Texas Secretary of State. The fee is $300, the organizer must be at least 18, and members' liability is generally limited to their investment.\n\nTaxes: a one-owner LLC is taxed like a sole proprietorship by default. Either way, if you net $400 or more, you owe 15.3% self-employment tax (12.4% Social Security, 2.9% Medicare).\n\nData: Texas Secretary of State (Form 205 instructions, revised Sept. 2026); IRS Publication 3402 and self-employment tax page (Nov. 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial or legal advice.\n\n#financialliteracy #entrepreneurship #smallbusiness #sidehustle #llc",
+   "sources": [
+    {
+     "title": "Selecting a Business Structure",
+     "publisher": "Texas Secretary of State",
+     "url": "https://www.sos.state.tx.us/corp/businessstructure.shtml",
+     "date": "accessed 2026-11-28"
+    },
+    {
+     "title": "Form 205: Instructions for Certificate of Formation, Limited Liability Company",
+     "publisher": "Texas Secretary of State",
+     "url": "https://www.sos.texas.gov/corp/instructions/205.shtml",
+     "date": "revised 2026-09"
+    },
+    {
+     "title": "Publication 3402, Taxation of Limited Liability Companies",
+     "publisher": "Internal Revenue Service",
+     "url": "https://www.irs.gov/publications/p3402",
+     "date": "accessed 2026-11-28"
+    },
+    {
+     "title": "Self-employment tax (Social Security and Medicare taxes)",
+     "publisher": "Internal Revenue Service",
+     "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+     "date": "2026-11-27"
+    }
+   ],
+   "recheck": ""
+  }
+ ]
+}
