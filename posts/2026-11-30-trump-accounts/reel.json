@@ -1,0 +1,181 @@
+{
+ "id": "trump-accounts",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Trump Accounts",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/trumpaccounts",
+   "date": "2026-10-21"
+  },
+  {
+   "title": "Treasury, IRS issue guidance on Trump Accounts (IR-2025-117)",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/newsroom/treasury-irs-issue-guidance-on-trump-accounts-established-under-the-working-families-tax-cuts-notice-announces-upcoming-regulations",
+   "date": "2025-12-02"
+  },
+  {
+   "title": "4 million children have been signed up for Trump Accounts with 1 million claiming the $1,000 pilot program contribution (IR-2026-42)",
+   "publisher": "Internal Revenue Service",
+   "url": "https://www.irs.gov/newsroom/4-million-children-have-been-signed-up-for-trump-accounts-with-1-million-claiming-the-1000-pilot-program-contribution",
+   "date": "2026-03-31"
+  }
+ ],
+ "recheck": "IRS sign-up numbers are as of March 31, 2026; check irs.gov/trumpaccounts for newer totals.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "IRS, 2026",
+   "kicker": "Investing for kids",
+   "title": "$1,000 for new babies",
+   "highlight": "$1,000",
+   "sub": "How Trump Accounts work, from the IRS.",
+   "sub_html": "How <b>Trump Accounts</b> work, from the IRS.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Got a little sibling born in twenty twenty five or later? The government may put one thousand dollars in an investing account for them.",
+     "show": "Got a little sibling born in 2025 or later? The government may put $1,000 in an investing account for them."
+    },
+    {
+     "voice": "michael",
+     "say": "It's called a Trump Account. Here's how it works.",
+     "show": "It's called a Trump Account. Here's how it works."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Pilot deposit",
+   "value": 1000,
+   "prefix": "$",
+   "label": "one-time deposit",
+   "note": "U.S. citizens with an SSN, born 2025 through 2028",
+   "cues": {
+    "value": "one"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Kids who are U.S. citizens with a Social Security number, born from twenty twenty five through twenty twenty eight, can get the one thousand dollars.",
+     "show": "Kids who are U.S. citizens with a Social Security number, born from 2025 through 2028, can get the $1,000."
+    },
+    {
+     "voice": "michael",
+     "say": "Parents have to elect it on I R S Form forty five forty seven.",
+     "show": "Parents have to elect it on IRS Form 4547."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Yearly limit",
+   "value": 5000,
+   "prefix": "$",
+   "label": "from family and others per year",
+   "note": "Employers can give up to $2,500 of it",
+   "cues": {
+    "value": "five"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Family and others can add up to five thousand dollars a year. Employers can chip in up to twenty five hundred of that.",
+     "show": "Family and others can add up to $5,000 a year. Employers can chip in up to $2,500 of that."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "How it's invested",
+   "numbered": false,
+   "items": [
+    "Index funds",
+    "Mostly U.S. stocks",
+    "Like the S&P 500"
+   ],
+   "cues": {
+    "items": [
+     "funds",
+     "U.S.",
+     "S"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "The money goes into funds that track the S and P five hundred or another index of mostly U.S. stocks.",
+     "show": "The money goes into funds that track the S&P 500 or another index of mostly U.S. stocks."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Locked until",
+   "value": 18,
+   "label": "years old",
+   "note": "Then it generally follows traditional IRA rules",
+   "cues": {
+    "value": "eighteen"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "No withdrawals before the year the child turns eighteen. After that, it generally works like a traditional I R A.",
+     "show": "No withdrawals before the year the child turns 18. After that, it generally works like a traditional IRA."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Sign-ups",
+   "value": 4,
+   "suffix": "M+",
+   "label": "kids signed up",
+   "note": "As of March 31, 2026. 1M+ claimed the $1,000",
+   "cues": {
+    "value": "four"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "By the end of March, families had signed up more than four million kids.",
+     "show": "By the end of March, families had signed up more than 4 million kids."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Start early. Returns aren't guaranteed.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: IRS, irs.gov/trumpaccounts",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to your parents if you have a sibling born since twenty twenty five.",
+     "show": "And send this to your parents if you have a sibling born since 2025."
+    }
+   ]
+  }
+ ]
+}
