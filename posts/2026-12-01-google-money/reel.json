@@ -1,0 +1,195 @@
+{
+ "id": "google-money",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Alphabet Announces Third Quarter 2026 Results",
+   "publisher": "Alphabet Investor Relations",
+   "url": "https://abc.xyz/investor/news/news-details/2026/Alphabet-Announces-Third-Quarter-2026-Results-2026-FCcqxfIfmh/default.aspx",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "Alphabet Q3 2026 earnings",
+   "publisher": "9to5Google",
+   "url": "https://9to5google.com/2026/10/28/alphabet-q3-2026-earnings/",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "Alphabet, Google, YouTube Q3 2026 earnings report",
+   "publisher": "The Desk",
+   "url": "https://thedesk.net/2026/10/alphabet-google-youtube-q3-2026-earnings-report/",
+   "date": "2026-10"
+  }
+ ],
+ "recheck": "",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Alphabet Q3 2026 earnings",
+   "kicker": "Tech money",
+   "title": "Google made $127.6B",
+   "highlight": "$127.6B",
+   "sub": "That's Alphabet, Google's parent, in just 3 months.",
+   "sub_html": "That's Alphabet, Google's parent, in <b>just 3 months</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Google Search and YouTube are free. But Google's parent, Alphabet, brought in one hundred twenty seven point six billion dollars in three months.",
+     "show": "Google Search and YouTube are free. But Google's parent, Alphabet, brought in $127.6 billion in three months."
+    },
+    {
+     "voice": "michael",
+     "say": "So where does it come from?",
+     "show": "So where does it come from?"
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Revenue, July to Sept.",
+   "items": [
+    [
+     "Search ads",
+     63.35,
+     "$63.4B"
+    ],
+    [
+     "Google Cloud",
+     30.71,
+     "$30.7B"
+    ],
+    [
+     "Subscriptions, devices",
+     14.29,
+     "$14.3B"
+    ],
+    [
+     "YouTube ads",
+     11.21,
+     "$11.2B"
+    ]
+   ],
+   "max": 70,
+   "source": "Alphabet Q3 2026 results",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Search ads are still the biggest piece: sixty three point four billion dollars, about half of everything.",
+     "show": "Search ads are still the biggest piece: $63.4 billion, about half of everything."
+    },
+    {
+     "voice": "michael",
+     "say": "YouTube ads added eleven point two billion.",
+     "show": "YouTube ads added $11.2 billion."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Google Cloud",
+   "value": 103,
+   "suffix": "%",
+   "label": "growth in one year",
+   "note": "$30.7B vs. $15.2B a year earlier",
+   "cues": {
+    "value": "doubled"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "The fastest growth is Google Cloud, which rents computing power to businesses. It more than doubled, to thirty point seven billion.",
+     "show": "The fastest growth is Google Cloud, which rents computing power to businesses. It more than doubled, to $30.7 billion."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "YouTube subscriptions",
+   "value": 150,
+   "suffix": "M+",
+   "label": "Music and Premium subscribers",
+   "note": "Worldwide, including free trials",
+   "cues": {
+    "value": "hundred"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "YouTube Music and Premium passed one hundred fifty million subscribers, including free trials.",
+     "show": "YouTube Music and Premium passed 150 million subscribers, including free trials."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Gemini app",
+   "value": 1,
+   "suffix": "B",
+   "label": "users",
+   "note": "Google's AI app",
+   "cues": {
+    "value": "billion"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "And Google's AI app, Gemini, hit one billion users.",
+     "show": "And Google's AI app, Gemini, hit 1 billion users."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Spending big",
+   "value": 51.4,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "label": "in capital spending",
+   "note": "In one quarter, up 114% from a year earlier",
+   "cues": {
+    "value": "fifty"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "To keep up, it spent fifty one point four billion dollars on buildings and equipment in one quarter, more than double last year.",
+     "show": "To keep up, it spent $51.4 billion on buildings and equipment in one quarter, more than double last year."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Free for you. Paid for by ads, cloud and subscriptions.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: Alphabet Q3 2026 results, Oct. 28, 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend who googles everything.",
+     "show": "And send this to the friend who googles everything."
+    }
+   ]
+  }
+ ]
+}

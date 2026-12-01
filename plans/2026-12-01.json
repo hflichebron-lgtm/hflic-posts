@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-01",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "tips-overtime-tax",
+   "date": "2026-12-01",
+   "day": "Tuesday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "First jobs and paychecks",
+   "format": "Explainer",
+   "folder": "posts/2026-12-01-tips-overtime-tax",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "IRS, 2025 to 2028",
+     "kicker": "Your paycheck",
+     "title": "Tips and overtime: the new tax break",
+     "sub": "Two federal deductions for 2025 through 2028, and who actually gets them."
+    },
+    {
+     "type": "text",
+     "heading": "No tax on tips",
+     "big": "Up to $25,000",
+     "body": [
+      "You can deduct up to $25,000 a year in qualified tips: voluntary cash or card tips from customers.",
+      "Your job must be on the IRS list of jobs that customarily got tips by Dec. 31, 2024."
+     ],
+     "source": "IRS, FS-2025-03"
+    },
+    {
+     "type": "text",
+     "heading": "No tax on overtime",
+     "big": "Up to $12,500",
+     "body": [
+      "Single filers can deduct up to $12,500 a year ($25,000 joint). Only the extra half of time-and-a-half counts.",
+      "Example (hypothetical): $10 base, $15 overtime. The extra $5 an hour qualifies."
+     ],
+     "source": "IRS, FS-2025-03"
+    },
+    {
+     "type": "text",
+     "heading": "The fine print",
+     "big": "Claim it on Schedule 1-A",
+     "body": [
+      "Both phase out above $150,000 of modified AGI ($300,000 joint).",
+      "You don't need to itemize, but you need a valid SSN on your return."
+     ],
+     "source": "IRS, FS-2025-03 and FS-2026-04"
+    },
+    {
+     "type": "end",
+     "takeaway": "Tips or overtime? Keep your pay stubs and W-2 for tax time."
+    }
+   ],
+   "caption": "Working a tipped or hourly job? Two federal tax deductions apply for 2025 through 2028.\n\nNo tax on tips: deduct up to $25,000 a year in qualified tips (voluntary cash or card tips from customers), if your job is on the IRS list of jobs that customarily got tips by Dec. 31, 2024.\n\nNo tax on overtime: deduct up to $12,500 a year ($25,000 joint), but only the extra \"half\" of time-and-a-half counts. Example (hypothetical): $10 base pay, $15 overtime pay, so $5 of each overtime hour qualifies.\n\nBoth phase out above $150,000 of modified AGI ($300,000 joint). You don't need to itemize, you need a valid SSN on your return, and you claim them on Schedule 1-A.\n\nData: IRS FS-2025-03 (July 2025); IRS FS-2026-04 (March 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not tax or financial advice.\n\n#financialliteracy #taxes #firstjob #paycheck #moneytips",
+   "sources": [
+    {
+     "title": "Working Families Tax Cuts: Tax deductions for working Americans and seniors (FS-2025-03)",
+     "publisher": "Internal Revenue Service",
+     "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-tax-deductions-for-working-americans-and-seniors",
+     "date": "2025-07-14"
+    },
+    {
+     "title": "Schedule 1-A, Additional Deductions: What to know about the new form (FS-2026-04)",
+     "publisher": "Internal Revenue Service",
+     "url": "https://www.irs.gov/newsroom/schedule-1-a-additional-deductions-what-to-know-about-the-new-form",
+     "date": "2026-03"
+    }
+   ],
+   "recheck": ""
+  }
+ ]
+}
