@@ -1,0 +1,191 @@
+{
+ "id": "starbucks-licensed",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Starbucks Reports Q4 and Full Fiscal Year 2026 Results",
+   "publisher": "Starbucks Investor Relations",
+   "url": "https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx",
+   "date": "2026-10-29"
+  }
+ ],
+ "recheck": "",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Starbucks FY2026 results",
+   "kicker": "Business models",
+   "title": "Who runs Starbucks?",
+   "highlight": "runs",
+   "sub": "Probably not Starbucks.",
+   "sub_html": "Probably <b>not Starbucks</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "There are forty one thousand six hundred seven Starbucks stores around the world.",
+     "show": "There are 41,607 Starbucks stores around the world."
+    },
+    {
+     "voice": "michael",
+     "say": "But Starbucks itself runs only about a third of them.",
+     "show": "But Starbucks itself runs only about a third of them."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Licensed stores",
+   "value": 68,
+   "suffix": "%",
+   "label": "run by partner companies",
+   "note": "Of 41,607 stores, Sept. 2026",
+   "cues": {
+    "value": "sixty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Sixty eight percent are licensed, run by partner companies under the Starbucks name.",
+     "show": "68% are licensed, run by partner companies under the Starbucks name."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "China",
+   "value": 7991,
+   "label": "now licensed",
+   "note": "After Starbucks sold its China store business, 2026",
+   "cues": {
+    "value": "seven"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "This year, Starbucks sold its China store business. Seven thousand nine hundred ninety one stores switched to licensed.",
+     "show": "This year, Starbucks sold its China store business. 7,991 stores switched to licensed."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "U.S. sales",
+   "value": 7.7,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "same-store growth",
+   "note": "Last quarter. Ticket +5.2%, visits +2.4%",
+   "cues": {
+    "value": "seven"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "In the U.S., sales at existing stores grew seven point seven percent last quarter.",
+     "show": "In the U.S., sales at existing stores grew 7.7% last quarter."
+    },
+    {
+     "voice": "michael",
+     "say": "People spent more per order, and came in more often.",
+     "show": "People spent more per order, and came in more often."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Stores by region",
+   "items": [
+    [
+     "International",
+     23431,
+     "23,431"
+    ],
+    [
+     "North America",
+     18176,
+     "18,176"
+    ]
+   ],
+   "max": 25000,
+   "source": "Starbucks, as of Sept. 27, 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "More Starbucks are now outside North America: twenty three thousand four hundred thirty one.",
+     "show": "More Starbucks are now outside North America: 23,431."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Full year",
+   "value": 37.9,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "label": "in revenue",
+   "note": "Fiscal 2026, up 2.0%",
+   "cues": {
+    "value": "thirty"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "For the full year, Starbucks brought in thirty seven point nine billion dollars.",
+     "show": "For the full year, Starbucks brought in $37.9 billion."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Next year",
+   "value": 1200,
+   "prefix": "~",
+   "label": "new stores planned",
+   "note": "Fiscal 2027, led by international growth",
+   "cues": {
+    "value": "twelve"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Next year, it plans about twelve hundred new stores, led by international growth.",
+     "show": "Next year, it plans about 1,200 new stores, led by international growth."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Same green logo. Often a different owner.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: Starbucks FY2026 results, Oct. 29, 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Follow H Flick for more business facts like this.",
+     "show": "Follow HFLIC for more business facts like this."
+    },
+    {
+     "voice": "heart",
+     "say": "And send this to your friend who's at Starbucks every day.",
+     "show": "And send this to your friend who's at Starbucks every day."
+    }
+   ]
+  }
+ ]
+}

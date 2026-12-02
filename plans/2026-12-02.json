@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-02",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "cfpb-complaints",
+   "date": "2026-12-02",
+   "day": "Wednesday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Financial protection and relationships",
+   "format": "Ranked list",
+   "folder": "posts/2026-12-02-cfpb-complaints",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "CFPB, March 2026",
+     "kicker": "Money complaints",
+     "title": "The top money complaints",
+     "sub": "Ranked by complaints the CFPB received in 2025, out of about 6.6 million."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Credit reports",
+     "big": "5.8 million",
+     "body": [
+      "88% of all complaints were about credit or consumer reports.",
+      "The most common issue: incorrect information on a report."
+     ],
+     "source": "CFPB, 2025 Consumer Response Annual Report"
+    },
+    {
+     "type": "text",
+     "heading": "#2 Debt collection",
+     "big": "387,400",
+     "body": [
+      "About 6% of all complaints were about debt collection.",
+      "That's more than 3 times as many as credit cards got."
+     ],
+     "source": "CFPB, 2025 Consumer Response Annual Report"
+    },
+    {
+     "type": "text",
+     "heading": "#3 Credit cards",
+     "big": "114,100",
+     "body": [
+      "About 2% of all complaints.",
+      "Complaints about general-purpose cards ran 38% above their 2023 to 2024 monthly average."
+     ],
+     "source": "CFPB, 2025 Consumer Response Annual Report"
+    },
+    {
+     "type": "text",
+     "heading": "#4 Checking or savings",
+     "big": "104,200",
+     "body": [
+      "About 2% of all complaints.",
+      "Checking account complaints ran 69% above their 2023 to 2024 average."
+     ],
+     "source": "CFPB, 2025 Consumer Response Annual Report"
+    },
+    {
+     "type": "chart",
+     "heading": "Complaints in 2025",
+     "items": [
+      [
+       "Credit reports",
+       5806.8,
+       "5.8M"
+      ],
+      [
+       "Debt collection",
+       387.4,
+       "387K"
+      ],
+      [
+       "Credit cards",
+       114.1,
+       "114K"
+      ],
+      [
+       "Checking, savings",
+       104.2,
+       "104K"
+      ],
+      [
+       "Money transfers",
+       102.9,
+       "103K"
+      ]
+     ],
+     "note": "Complaints received by the CFPB, by product",
+     "source": "CFPB, March 31, 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Check your credit reports for mistakes. If a company won't fix it, file at consumerfinance.gov."
+    }
+   ],
+   "caption": "In 2025, the Consumer Financial Protection Bureau (CFPB) received about 6.6 million consumer complaints, roughly double 2024. The top four products people complained about:\n\n1. Credit or consumer reports: about 5.8 million (88%)\n2. Debt collection: about 387,400\n3. Credit cards: about 114,100\n4. Checking or savings accounts: about 104,200\n\nThe most common credit report issue was incorrect information on the report. Companies responded on time to 99.6% of complaints sent to them.\n\nCheck your credit reports for mistakes. If a company won't fix a problem, you can file a complaint at consumerfinance.gov.\n\nData: CFPB, 2025 Consumer Response Annual Report (March 31, 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #creditreport #credit #consumerprotection #moneytips",
+   "sources": [
+    {
+     "title": "2025 Consumer Response Annual Report",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/data-research/research-reports/2025-consumer-response-annual-report/",
+     "date": "2026-03-31"
+    },
+    {
+     "title": "Consumer Response Annual Report, January 1 to December 31, 2025 (PDF)",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://files.consumerfinance.gov/f/documents/cfpb_2025-cr-annual-report_2026-03.pdf",
+     "date": "2026-03"
+    }
+   ],
+   "recheck": ""
+  }
+ ]
+}
