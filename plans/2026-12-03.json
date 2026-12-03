@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-03",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "first-bank-account",
+   "date": "2026-12-03",
+   "day": "Thursday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "Turning 18 and financial independence",
+   "format": "Explainer",
+   "folder": "posts/2026-12-03-first-bank-account",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "Federal Reserve and FDIC",
+     "kicker": "Turning 18",
+     "title": "Your first bank account",
+     "sub": "Young adults are twice as likely to be unbanked. Check these things first."
+    },
+    {
+     "type": "text",
+     "heading": "Who's unbanked",
+     "big": "12% of adults 18 to 29",
+     "body": [
+      "In 2025, 12% of adults 18 to 29 had no bank account. For all adults: 6%.",
+      "Unbanked adults were more likely to pay to cash checks or buy money orders: 28% vs. 11%."
+     ],
+     "source": "Federal Reserve, May 2026"
+    },
+    {
+     "type": "text",
+     "heading": "Watch the fees",
+     "big": "15% paid overdraft fees",
+     "body": [
+      "15% of adults 18 to 29 with an account paid an overdraft fee in the past year.",
+      "Before opening one, ask about fees, minimums and overdraft settings."
+     ],
+     "source": "Federal Reserve, May 2026"
+    },
+    {
+     "type": "text",
+     "heading": "Keep it protected",
+     "big": "Up to $250,000",
+     "body": [
+      "FDIC insurance covers up to $250,000 per depositor, per insured bank, for each ownership category.",
+      "It only covers money on deposit at an FDIC-insured bank. Stocks, crypto and mutual funds aren't covered."
+     ],
+     "source": "FDIC, Deposit Insurance At A Glance"
+    },
+    {
+     "type": "end",
+     "takeaway": "Pick an account with no monthly fee and FDIC insurance."
+    }
+   ],
+   "caption": "Turning 18 soon? In 2025, 12% of adults 18 to 29 had no bank account, twice the 6% rate for all adults. Unbanked adults were much more likely to pay to cash checks or buy money orders (28% vs. 11% of banked adults).\n\nFees matter too: 15% of adults 18 to 29 with an account paid an overdraft fee in the past year. Before you open an account, ask about monthly fees, minimum balances and overdraft settings.\n\nAnd make sure it's protected. FDIC insurance covers up to $250,000 per depositor, per insured bank, for each account ownership category, and only for money on deposit at an FDIC-insured bank. Stocks, crypto and mutual funds aren't covered.\n\nData: Federal Reserve, Economic Well-Being of U.S. Households in 2025 (May 2026); FDIC.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #banking #turning18 #moneytips #adulting",
+   "sources": [
+    {
+     "title": "Economic Well-Being of U.S. Households in 2025: Banking and Credit",
+     "publisher": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-banking.htm",
+     "date": "2026-05-26"
+    },
+    {
+     "title": "Deposit Insurance At A Glance",
+     "publisher": "Federal Deposit Insurance Corporation",
+     "url": "https://www.fdic.gov/resources/deposit-insurance/brochures/deposits-at-a-glance",
+     "date": "accessed 2026-12-02"
+    }
+   ],
+   "recheck": ""
+  }
+ ]
+}

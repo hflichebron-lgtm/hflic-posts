@@ -1,0 +1,227 @@
+{
+ "id": "gdp-growth",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "GDP (Second Estimate) and Corporate Profits, 3rd Quarter 2026",
+   "publisher": "U.S. Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/2026/gdp-second-estimate-and-corporate-profits-3rd-quarter-2026",
+   "date": "2026-11-25"
+  },
+  {
+   "title": "GDP (Advance Estimate), 3rd Quarter 2026",
+   "publisher": "U.S. Bureau of Economic Analysis",
+   "url": "https://www.bea.gov/news/2026/gdp-advance-estimate-3rd-quarter-2026/",
+   "date": "2026-10-29"
+  },
+  {
+   "title": "Schedule of Selected Releases for December 2026",
+   "publisher": "U.S. Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+   "date": "accessed 2026-12-02"
+  },
+  {
+   "title": "Meeting calendars and information (FOMC 2026)",
+   "publisher": "Federal Reserve Board",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "date": "accessed 2026-12-02"
+  }
+ ],
+ "recheck": "BEA's third estimate of Q3 GDP comes Dec. 23, 2026.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "BEA, Nov. 25, 2026",
+   "kicker": "The economy",
+   "title": "GDP grew 4.3%",
+   "highlight": "4.3%",
+   "sub": "What that number means, in under a minute.",
+   "sub_html": "What that number means, <b>in under a minute</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "The U.S. economy grew at a four point three percent yearly pace last quarter.",
+     "show": "The U.S. economy grew at a 4.3% yearly pace last quarter."
+    },
+    {
+     "voice": "michael",
+     "say": "That's up from two point two percent the quarter before. So what does it mean?",
+     "show": "That's up from 2.2% the quarter before. So what does it mean?"
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "What GDP is",
+   "numbered": false,
+   "items": [
+    "Everything the U.S. produces",
+    "Goods and services",
+    "Real GDP: minus inflation"
+   ],
+   "cues": {
+    "items": [
+     "everything",
+     "goods",
+     "Real"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "GDP is the value of everything the country produces, goods and services.",
+     "show": "GDP is the value of everything the country produces, goods and services."
+    },
+    {
+     "voice": "michael",
+     "say": "Real GDP takes out inflation, so it shows if we actually made more.",
+     "show": "Real GDP takes out inflation, so it shows if we actually made more."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "The catch",
+   "value": 1.1,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "in 3 months",
+   "note": "4.3% is that pace stretched over a year",
+   "cues": {
+    "value": "one"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Quick catch: the economy grew one point one percent in those three months. Four point three is that pace over a full year.",
+     "show": "Quick catch: the economy grew 1.1% in those three months. 4.3% is that pace over a full year."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Real GDP growth",
+   "items": [
+    [
+     "Q2 2026",
+     2.2,
+     "2.2%"
+    ],
+    [
+     "Q3, first estimate",
+     3.4,
+     "3.4%"
+    ],
+    [
+     "Q3, revised",
+     4.3,
+     "4.3%"
+    ]
+   ],
+   "max": 5,
+   "source": "BEA, annual rates",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "The first estimate was three point four. It got revised up, mostly from business investment and consumer spending.",
+     "show": "The first estimate was 3.4%. It got revised up, mostly from business investment and consumer spending."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Prices",
+   "value": 2.1,
+   "suffix": "%",
+   "decimals": 1,
+   "label": "inflation pace",
+   "note": "PCE prices, yearly pace. Core (no food, energy): 2.5%",
+   "cues": {
+    "value": "two"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Prices rose at a two point one percent yearly pace. Without food and energy, two point five.",
+     "show": "Prices rose at a 2.1% yearly pace. Without food and energy, 2.5%."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Company profits",
+   "value": 206,
+   "prefix": "+$",
+   "suffix": "B",
+   "label": "in one quarter",
+   "note": "Profits from current production, Q3 2026",
+   "cues": {
+    "value": "two"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "And company profits rose two hundred six billion dollars.",
+     "show": "And company profits rose $206 billion."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "Coming up",
+   "numbered": false,
+   "items": [
+    "Fri., Dec. 4: jobs report",
+    "Dec. 9: Fed decision",
+    "Dec. 10: inflation report"
+   ],
+   "cues": {
+    "items": [
+     "jobs",
+     "Fed",
+     "inflation"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Next up: the jobs report on Friday, the Fed's decision on December ninth, and inflation on the tenth.",
+     "show": "Next up: the jobs report on Friday, the Fed's decision on December 9, and inflation on the 10th."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "GDP measures the whole economy. Your budget measures yours.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: BEA, Nov. 25, 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "heart",
+     "say": "And send this to the friend with an econ test coming up.",
+     "show": "And send this to the friend with an econ test coming up."
+    }
+   ]
+  }
+ ]
+}
