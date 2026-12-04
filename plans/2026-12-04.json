@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-04",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "fico-factors",
+   "date": "2026-12-04",
+   "day": "Friday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Banking and credit",
+   "format": "Ranked list",
+   "folder": "posts/2026-12-04-fico-factors",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "myFICO and St. Louis Fed",
+     "kicker": "Your credit score",
+     "title": "What your FICO score is made of",
+     "sub": "The 5 parts, ranked by how much they count for most people."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Payment history",
+     "big": "35%",
+     "body": [
+      "How you've paid your accounts over time. It counts the most.",
+      "Set up autopay for at least the minimum so you never miss a payment."
+     ],
+     "source": "myFICO"
+    },
+    {
+     "type": "text",
+     "heading": "#2 Amounts owed",
+     "big": "30%",
+     "body": [
+      "Your total debt and how much of your available credit you're using.",
+      "Example (hypothetical): a $300 balance on a $1,000 limit is 30% used."
+     ],
+     "source": "myFICO"
+    },
+    {
+     "type": "text",
+     "heading": "#3 Length of history",
+     "big": "15%",
+     "body": [
+      "How long your accounts have been open, including your oldest and newest.",
+      "Closing an old card can shorten your history and may lower your score."
+     ],
+     "source": "myFICO; St. Louis Fed, Sept. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#4 (tie) New credit, mix",
+     "big": "10% each",
+     "body": [
+      "New credit: accounts opened and credit inquiries in the past 12 months.",
+      "Credit mix: the types of credit you have, like cards and installment loans."
+     ],
+     "source": "myFICO"
+    },
+    {
+     "type": "chart",
+     "heading": "Your FICO score",
+     "items": [
+      [
+       "Payment history",
+       35,
+       "35%"
+      ],
+      [
+       "Amounts owed",
+       30,
+       "30%"
+      ],
+      [
+       "Length of history",
+       15,
+       "15%"
+      ],
+      [
+       "New credit",
+       10,
+       "10%"
+      ],
+      [
+       "Credit mix",
+       10,
+       "10%"
+      ]
+     ],
+     "note": "Weights for most people. They vary by person.",
+     "source": "myFICO"
+    },
+    {
+     "type": "end",
+     "takeaway": "Pay on time and keep balances low. Checking your own score won't hurt it."
+    }
+   ],
+   "caption": "Your FICO score is built from five parts. For most people, here's how much each one counts:\n\n1. Payment history: 35%\n2. Amounts owed: 30%\n3. Length of credit history: 15%\n4. New credit: 10% and credit mix: 10%\n\nThe importance can vary from person to person. A few myths, from the St. Louis Fed: checking your own score doesn't hurt it (soft inquiries don't count), carrying a balance doesn't help (paying in full still builds credit), and your income isn't part of your score.\n\nData: myFICO, What's in my FICO Scores; Federal Reserve Bank of St. Louis (Sept. 2, 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #creditscore #credit #turning18 #moneytips",
+   "sources": [
+    {
+     "title": "What's in my FICO Scores?",
+     "publisher": "myFICO (FICO)",
+     "url": "https://www.myfico.com/crediteducation/whatsinyourscore.aspx",
+     "date": "accessed 2026-12-03"
+    },
+    {
+     "title": "The Truth About Common Credit Score Myths",
+     "publisher": "Federal Reserve Bank of St. Louis (Open Vault)",
+     "url": "https://www.stlouisfed.org/open-vault/2026/sep/truth-about-common-credit-score-myths",
+     "date": "2026-09-02"
+    }
+   ],
+   "recheck": ""
+  }
+ ]
+}

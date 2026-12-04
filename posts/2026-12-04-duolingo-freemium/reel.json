@@ -1,0 +1,212 @@
+{
+ "id": "duolingo-freemium",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Duolingo Q3 2026 Shareholder Letter (Form 8-K exhibit)",
+   "publisher": "Duolingo, via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26share.htm",
+   "date": "2026-11-03"
+  },
+  {
+   "title": "Duolingo Q3 2026 press release (Form 8-K exhibit)",
+   "publisher": "Duolingo, via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001562088/000162828026069474/q3fy26duolingo9-30x26xpres.htm",
+   "date": "2026-11-03"
+  }
+ ],
+ "recheck": "",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Duolingo Q3 2026 results",
+   "kicker": "Tech money",
+   "title": "$309M from a free app",
+   "highlight": "$309M",
+   "sub": "So who's paying the owl?",
+   "sub_html": "So who's <b>paying the owl</b>?",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Duolingo is free to use. But in three months, it brought in three hundred nine million dollars.",
+     "show": "Duolingo is free to use. But in three months, it brought in $309 million."
+    },
+    {
+     "voice": "michael",
+     "say": "So who's paying?",
+     "show": "So who's paying?"
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Daily learners",
+   "value": 64.9,
+   "suffix": "M",
+   "decimals": 1,
+   "label": "people every day",
+   "note": "Up 29% from a year earlier",
+   "cues": {
+    "value": "sixty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Sixty four point nine million people use it every day, up twenty nine percent in a year.",
+     "show": "64.9 million people use it every day, up 29% in a year."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Who pays",
+   "value": 13.1,
+   "suffix": "M",
+   "decimals": 1,
+   "label": "paid subscribers",
+   "note": "About 8.6% of 153.1M monthly users (HFLIC math)",
+   "cues": {
+    "value": "thirteen"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Only thirteen point one million pay for a subscription. That's under nine percent of monthly users.",
+     "show": "Only 13.1 million pay for a subscription. That's under 9% of monthly users."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Revenue, July to Sept.",
+   "items": [
+    [
+     "Subscriptions",
+     270.0,
+     "$270.0M"
+    ],
+    [
+     "Ads",
+     20.8,
+     "$20.8M"
+    ],
+    [
+     "Everything else",
+     18.2,
+     "$18.2M"
+    ]
+   ],
+   "max": 300,
+   "source": "Duolingo Q3 2026 shareholder letter",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "But those subscribers bring in two hundred seventy million dollars. That's eighty seven percent of revenue.",
+     "show": "But those subscribers bring in $270 million. That's 87% of revenue."
+    },
+    {
+     "voice": "michael",
+     "say": "Ads add just twenty point eight million.",
+     "show": "Ads add just $20.8 million."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "The freemium model",
+   "numbered": true,
+   "items": [
+    "Free app pulls people in",
+    "A small share upgrades",
+    "Upgrades pay the bills"
+   ],
+   "cues": {
+    "items": [
+     "free",
+     "small",
+     "bills"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "That's the freemium model. A free app pulls in millions, a small share upgrades, and those upgrades pay the bills.",
+     "show": "That's the freemium model. A free app pulls in millions, a small share upgrades, and those upgrades pay the bills."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Profit",
+   "value": 27.2,
+   "prefix": "$",
+   "suffix": "M",
+   "decimals": 1,
+   "label": "net income in 3 months",
+   "note": "July to Sept. 2026",
+   "cues": {
+    "value": "twenty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Duolingo kept twenty seven point two million dollars in profit that quarter.",
+     "show": "Duolingo kept $27.2 million in profit that quarter."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "2026 forecast",
+   "value": 1.22,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 2,
+   "label": "expected revenue",
+   "note": "Up 18%, company guidance",
+   "cues": {
+    "value": "one"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "And it expects about one point two two billion dollars in revenue for all of twenty twenty six.",
+     "show": "And it expects about $1.22 billion in revenue for all of 2026."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Free app, paid upgrades. That's freemium.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: Duolingo Q3 2026 shareholder letter, Nov. 3, 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend who never breaks their streak.",
+     "show": "And send this to the friend who never breaks their streak."
+    }
+   ]
+  }
+ ]
+}
