@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-05",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "jobs-report",
+   "date": "2026-12-05",
+   "day": "Saturday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "College and career economics",
+   "format": "Explainer",
+   "folder": "posts/2026-12-05-jobs-report",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "BLS, Dec. 4, 2026",
+     "kicker": "The job market",
+     "title": "November's jobs report, explained",
+     "sub": "What the new numbers mean if you're looking for a job."
+    },
+    {
+     "type": "text",
+     "heading": "Jobs added",
+     "big": "-6,000",
+     "body": [
+      "Payrolls were essentially flat in November.",
+      "September and October were revised down by a combined 78,000 jobs."
+     ],
+     "source": "BLS, Dec. 4, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "Unemployment",
+     "big": "4.0% overall",
+     "body": [
+      "The overall unemployment rate was 4.0%.",
+      "For teenagers, it was 13.5%, more than three times as high."
+     ],
+     "source": "BLS, Dec. 4, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "Pay",
+     "big": "$38.10 an hour",
+     "body": [
+      "Average hourly pay for private workers rose 8 cents in November.",
+      "That's up 3.0% from a year earlier."
+     ],
+     "source": "BLS, Dec. 4, 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Teens face a tougher job market. Start applying early for summer jobs and internships."
+    }
+   ],
+   "caption": "The November jobs report came out Dec. 4. The short version for job hunters:\n\nPayrolls were essentially flat (down 6,000 jobs), and September and October were revised down by a combined 78,000. The unemployment rate was 4.0%, but for teenagers it was 13.5%, more than three times higher.\n\nPay kept rising: average hourly earnings for private workers hit $38.10, up 8 cents in the month and 3.0% from a year earlier. Health care (+17,000) and manufacturing (+13,000) added jobs, while couriers and messengers lost 22,000.\n\nLooking for a summer job or internship? Start applying early.\n\nData: U.S. Bureau of Labor Statistics, The Employment Situation, November 2026 (Dec. 4, 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #jobs #careers #economy #teenjobs",
+   "sources": [
+    {
+     "title": "The Employment Situation, November 2026",
+     "publisher": "U.S. Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+     "date": "2026-12-04"
+    }
+   ],
+   "recheck": "December jobs report comes in early January 2027."
+  }
+ ]
+}

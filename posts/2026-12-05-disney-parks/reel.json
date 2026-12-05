@@ -1,0 +1,194 @@
+{
+ "id": "disney-parks",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Disney fiscal Q4 2026 earnings report",
+   "publisher": "The Desk",
+   "url": "https://thedesk.net/2026/11/disney-fiscal-q4-2026-earnings-report/",
+   "date": "2026-11"
+  },
+  {
+   "title": "Disney Q4 earnings 2026",
+   "publisher": "The Walt Disney Company",
+   "url": "https://thewaltdisneycompany.com/news/disney-q4-earnings-2026/",
+   "date": "2026-11-17"
+  },
+  {
+   "title": "Disney beats fourth-quarter earnings estimates as streaming revenue rises 19%",
+   "publisher": "Finviz (Reuters)",
+   "url": "https://finviz.com/news/424018/disney-beats-fourth-quarter-earnings-estimates-as-streaming-revenue-rises-19",
+   "date": "2026-11"
+  }
+ ],
+ "recheck": "",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Disney fiscal Q4 2026",
+   "kicker": "Business models",
+   "title": "The mouse's money maker",
+   "highlight": "money maker",
+   "sub": "Hint: you can ride it.",
+   "sub_html": "Hint: <b>you can ride it</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Disney brought in twenty five point nine billion dollars in three months.",
+     "show": "Disney brought in $25.9 billion in three months."
+    },
+    {
+     "voice": "michael",
+     "say": "And its biggest profit maker isn't movies or streaming.",
+     "show": "And its biggest profit maker isn't movies or streaming."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Parks, cruises, merch",
+   "value": 2.3,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "label": "operating income",
+   "note": "Disney Experiences, up 20%",
+   "cues": {
+    "value": "two"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Its parks, cruises and merchandise unit made two point three billion dollars in operating income.",
+     "show": "Its parks, cruises and merchandise unit made $2.3 billion in operating income."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Share of profit",
+   "value": 46,
+   "prefix": "~",
+   "suffix": "%",
+   "label": "of segment profit",
+   "note": "HFLIC math: $2.3B of nearly $5B",
+   "cues": {
+    "value": "half"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "That's close to half of all of Disney's segment profit.",
+     "show": "That's close to half of all of Disney's segment profit."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Operating income",
+   "items": [
+    [
+     "Parks and Experiences",
+     2.3,
+     "$2.3B"
+    ],
+    [
+     "Movies, TV, streaming",
+     1.3,
+     "$1.3B"
+    ],
+    [
+     "Streaming alone",
+     0.824,
+     "$824M"
+    ]
+   ],
+   "max": 2.5,
+   "source": "Disney fiscal Q4 2026, via The Desk",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Movies, TV and streaming together made one point three billion.",
+     "show": "Movies, TV and streaming together made $1.3 billion."
+    },
+    {
+     "voice": "michael",
+     "say": "Streaming alone made eight hundred twenty four million, about double last year.",
+     "show": "Streaming alone made $824 million, about double last year."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Full year",
+   "value": 102.3,
+   "prefix": "$",
+   "suffix": "B",
+   "decimals": 1,
+   "label": "revenue in fiscal 2026",
+   "note": "Up 8.4% from fiscal 2025",
+   "cues": {
+    "value": "one"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "For the full year, Disney passed one hundred billion dollars in revenue: one hundred two point three billion.",
+     "show": "For the full year, Disney passed $100 billion in revenue: $102.3 billion."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Next year",
+   "value": 9,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "planned spending",
+   "note": "Capital spending in fiscal 2027, incl. park and cruise capacity",
+   "cues": {
+    "value": "nine"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Next year it plans to spend about nine billion dollars, including on more park and cruise capacity.",
+     "show": "Next year it plans to spend about $9 billion, including on more park and cruise capacity."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "The movies build the fans. The parks cash in.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business facts like this",
+   "source": "Data: Disney fiscal Q4 2026 results, Nov. 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Follow H Flick for more business facts like this.",
+     "show": "Follow HFLIC for more business facts like this."
+    },
+    {
+     "voice": "heart",
+     "say": "And send this to the friend who's always begging to go to Disney World.",
+     "show": "And send this to the friend who's always begging to go to Disney World."
+    }
+   ]
+  }
+ ]
+}
