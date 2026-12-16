@@ -5,12 +5,11 @@ Set up 2026-11-09. This file is the instruction set for the nightly run that mak
 ## The schedule (Instagram only, America/Chicago)
 - 7:00 AM: one slideshow (carousel). Cloud task "HFLIC 7 AM slideshow" posts it automatically at about 6:51 AM.
 - 9:00 AM: one reel (two AI voices). Cloud task "HFLIC 9 AM reel" posts it automatically at about 8:51 AM unless Tommy asked for changes ("Changes requested") or said skip ("Skipped").
-- Every evening at about 6:37 PM: this run makes tomorrow's two posts, uploads them, queues them, and sends Tommy the reel to look at.
+- Every evening at about 5:37 PM: the cloud task "HFLIC nightly content" makes tomorrow's two posts, uploads them and queues them as Planned. Tommy approved fully automatic posting on 2026-12-16; he can still reply 'change' or 'skip' in a chat before 8:45 AM.
 - The slideshow and the reel are on different topics, from different topic ranges.
 
-## Step 0: keep the chain going (do this first, every run)
-1. With list_triggers (include_completed false), check for a pending one-shot reminder named "HFLIC nightly content run" set for tomorrow. If there isn't one, create it with send_later: at = tomorrow 18:37 [America/Chicago], name "HFLIC nightly content run", initiation "human_schedule", message exactly: "HFLIC nightly content run: follow playbook/daily-run.md in /home/claude/hflic-posts (clone https://github.com/hflichebron-lgtm/hflic-posts there first if it's missing). Make tomorrow's 7 AM slideshow and 9 AM reel."
-2. Never create two reminders for the same evening.
+## Step 0: how the run is triggered
+Since 2026-12-16 the nightly run is the recurring cloud task "HFLIC nightly content" (5:37 PM Central every day). It runs in the cloud, needs no computer and no approval from Tommy, and pushes to this repo itself. The old send_later reminder chain ("HFLIC nightly content run") stopped after Dec 5 because it depended on one chat session; don't recreate it.
 
 ## Step 1: set up
 - cd /home/claude/hflic-posts (if missing: git clone https://github.com/hflichebron-lgtm/hflic-posts /home/claude/hflic-posts), then git pull --rebase origin main.
