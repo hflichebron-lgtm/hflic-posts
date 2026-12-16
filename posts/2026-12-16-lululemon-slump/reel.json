@@ -1,0 +1,180 @@
+{
+ "id": "lululemon-slump",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "lululemon athletica inc. announces third quarter fiscal 2026 results (Form 8-K, Exhibit 99.1)",
+   "publisher": "lululemon athletica inc. via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001397187/000139718726000149/lulu-20261101xex991.htm",
+   "date": "2026-12-08"
+  }
+ ],
+ "recheck": "",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "lululemon Q3 2026",
+   "kicker": "Business models",
+   "title": "Lululemon's U.S. slump",
+   "highlight": "U.S. slump",
+   "sub": "Hint: one country is still growing.",
+   "sub_html": "Hint: <b>one country</b> is still growing.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Lululemon made two point three billion dollars in three months.",
+     "show": "Lululemon made $2.3 billion in three months."
+    },
+    {
+     "voice": "michael",
+     "say": "That's nine percent less than a year ago.",
+     "show": "That's 9% less than a year ago."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "United States",
+   "value": 17,
+   "prefix": "-",
+   "suffix": "%",
+   "label": "U.S. revenue",
+   "note": "Q3 2026 vs. Q3 2025",
+   "cues": {
+    "value": "seventeen"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "In the United States, revenue fell seventeen percent.",
+     "show": "In the United States, revenue fell 17%."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Mainland China",
+   "value": 12,
+   "prefix": "+",
+   "suffix": "%",
+   "label": "China revenue",
+   "note": "Q3 2026 vs. Q3 2025",
+   "cues": {
+    "value": "twelve"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "But in mainland China, revenue grew twelve percent.",
+     "show": "But in mainland China, revenue grew 12%."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Comparable sales",
+   "value": 13,
+   "prefix": "-",
+   "suffix": "%",
+   "label": "comparable sales",
+   "note": "Stores open a year or more, plus online",
+   "cues": {
+    "value": "thirteen"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Comparable sales, from older stores plus online, fell thirteen percent.",
+     "show": "Comparable sales, from older stores plus online, fell 13%."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Profit in the quarter",
+   "items": [
+    [
+     "Q3 2025",
+     306.8,
+     "$307M"
+    ],
+    [
+     "Q3 2026",
+     191.5,
+     "$191M"
+    ]
+   ],
+   "max": 350,
+   "source": "lululemon Q3 2026 results",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Profit dropped from three hundred seven million to one hundred ninety one million dollars.",
+     "show": "Profit dropped from $307 million to $191 million."
+    },
+    {
+     "voice": "heart",
+     "say": "That's about thirty eight percent less.",
+     "show": "That's about 38% less."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Quitting shoes",
+   "value": 35,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "cost to exit footwear",
+   "note": "Estimated $30M to $35M in Q4 charges",
+   "cues": {
+    "value": "thirty"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "It's also quitting footwear, and will stop selling shoes in early twenty twenty seven.",
+     "show": "It's also quitting footwear, and will stop selling shoes in early 2027."
+    },
+    {
+     "voice": "heart",
+     "say": "That could cost up to thirty five million dollars this quarter.",
+     "show": "That could cost up to $35 million this quarter."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Even famous brands have to keep earning their fans.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business facts like this",
+   "source": "Data: lululemon Q3 2026 results, Dec. 8, 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Follow H Flick for more business facts like this.",
+     "show": "Follow HFLIC for more business facts like this."
+    },
+    {
+     "voice": "heart",
+     "say": "And send this to the friend who basically lives in Lululemon.",
+     "show": "And send this to the friend who basically lives in Lululemon."
+    }
+   ]
+  }
+ ]
+}

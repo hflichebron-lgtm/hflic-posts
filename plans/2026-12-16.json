@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-16",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "fed-rate-hike",
+   "date": "2026-12-16",
+   "day": "Wednesday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "The economy",
+   "format": "Explainer",
+   "folder": "posts/2026-12-16-fed-rate-hike",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "Federal Reserve, Dec. 9, 2026",
+     "kicker": "Interest rates",
+     "title": "The Fed raised rates. What changes for you?",
+     "sub": "Credit cards, savings and student loans, explained."
+    },
+    {
+     "type": "text",
+     "heading": "Credit cards",
+     "big": "22.36% average",
+     "body": [
+      "That's the average rate on cards that charged interest. Most card rates follow the prime rate, which big banks raised from 7.00% to 7.25%.",
+      "Example: on $1,000 carried for a year, the hike adds about $2.50. The 22.36% rate itself costs about $224."
+     ],
+     "source": "Federal Reserve G.19, Q3 2026; Wells Fargo, Dec. 10"
+    },
+    {
+     "type": "text",
+     "heading": "Savings",
+     "big": "0.39% average",
+     "body": [
+      "That's the national average savings rate. $1,000 earns about $3.90 a year.",
+      "Banks don't have to raise savings rates after a hike. Compare rates and check for FDIC insurance."
+     ],
+     "source": "FDIC national rates, Nov. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "Federal student loans",
+     "big": "6.52% fixed",
+     "body": [
+      "New undergrad Direct Loans this school year keep 6.52% for the life of the loan.",
+      "The Fed's hike doesn't change that rate. Private student loans can be variable, so read the terms."
+     ],
+     "source": "Federal Student Aid, 2026-27 rates"
+    },
+    {
+     "type": "end",
+     "takeaway": "Rate hikes hit borrowers first. Pay your card in full and shop around for savings."
+    }
+   ],
+   "caption": "The Federal Reserve raised its benchmark rate by 0.25 point on Dec. 9, to a range of 4% to 4.25%. Here's what that means for your money.\n\nCredit cards: most card rates follow the prime rate, which big banks raised from 7.00% to 7.25%. On a $1,000 balance carried for a year, the hike adds about $2.50 in interest. The bigger cost is the rate itself: the average card that charged interest was at 22.36%, about $224 a year on that same $1,000 (hypothetical example, simple interest).\n\nSavings: the national average savings rate is 0.39%, and banks don't have to raise it, so compare rates. Federal student loans are fixed for life (6.52% for new undergrad loans this school year), so the hike doesn't change them.\n\nData: Federal Reserve (Dec. 9, 2026), Federal Reserve G.19 (Q3 2026), FDIC national rates (Nov. 2026), Federal Student Aid, Wells Fargo prime rate (Dec. 10, 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #federalreserve #interestrates #creditcards #studentfinance",
+   "sources": [
+    {
+     "title": "Federal Reserve issues FOMC statement",
+     "publisher": "Board of Governors of the Federal Reserve System",
+     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+     "date": "2026-12-09"
+    },
+    {
+     "title": "Consumer Credit - G.19",
+     "publisher": "Board of Governors of the Federal Reserve System",
+     "url": "https://www.federalreserve.gov/releases/g19/20261207/",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "National Rate: Savings (SNDR)",
+     "publisher": "FDIC via FRED",
+     "url": "https://fred.stlouisfed.org/series/SNDR",
+     "date": "2026-11"
+    },
+    {
+     "title": "Interest Rates for Federal Direct Loans First Disbursed Between July 1, 2026 and June 30, 2027",
+     "publisher": "Federal Student Aid",
+     "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027",
+     "date": "2026-06-04"
+    },
+    {
+     "title": "Wells Fargo increases prime rate to 7.25 percent",
+     "publisher": "FF News",
+     "url": "https://ffnews.com/news/wells-fargo-bank-increases-prime-rate-to-7-25-percent-2fe16fb4",
+     "date": "2026-12-09"
+    }
+   ],
+   "recheck": "Fed target range still 4% to 4.25% (next FOMC meeting late Jan 2027)."
+  }
+ ]
+}
