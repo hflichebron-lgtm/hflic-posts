@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-17",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "holiday-prices",
+   "date": "2026-12-17",
+   "day": "Thursday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "The economy",
+   "format": "Top 4",
+   "folder": "posts/2026-12-17-holiday-prices",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "BLS CPI, Nov. 2026",
+     "kicker": "Holiday prices",
+     "title": "4 holiday costs that jumped",
+     "sub": "Ranked by price change, Nov. 2025 to Nov. 2026. Overall prices: up 3.7%."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Airline fares",
+     "big": "+29.7%",
+     "body": [
+      "Flying home for the holidays costs a lot more than last year.",
+      "Example (hypothetical): a $300 flight at last year's prices is about $389 now."
+     ],
+     "source": "BLS CPI, Nov. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#2 Gasoline",
+     "big": "+22.2%",
+     "body": [
+      "Driving to see family costs more too. A $40 fill-up last year is about $49 now (hypothetical).",
+      "Good news: gas prices fell 8.6% in November alone (seasonally adjusted)."
+     ],
+     "source": "BLS CPI, Nov. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#3 Toys",
+     "big": "+8.7%",
+     "body": [
+      "Gifts for younger siblings and cousins cost more than overall inflation.",
+      "Example (hypothetical): a $50 toy last year is about $54.35 now."
+     ],
+     "source": "BLS CPI, Nov. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#4 Eating out",
+     "big": "+3.9%",
+     "body": [
+      "Restaurant prices, called food away from home, rose a bit faster than prices overall.",
+      "A $15 meal last year is about $15.58 now (hypothetical). Small increases add up over many meals."
+     ],
+     "source": "BLS CPI, Nov. 2026"
+    },
+    {
+     "type": "chart",
+     "heading": "Price change in 12 months",
+     "items": [
+      [
+       "Airline fares",
+       29.7,
+       "+29.7%"
+      ],
+      [
+       "Gasoline",
+       22.2,
+       "+22.2%"
+      ],
+      [
+       "Toys",
+       8.7,
+       "+8.7%"
+      ],
+      [
+       "Eating out",
+       3.9,
+       "+3.9%"
+      ],
+      [
+       "All items",
+       3.7,
+       "+3.7%"
+      ]
+     ],
+     "note": "Nov. 2025 to Nov. 2026, not seasonally adjusted.",
+     "source": "BLS Consumer Price Index, Dec. 10, 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Set a holiday budget before you book or shop, and compare prices on big buys."
+    }
+   ],
+   "caption": "Holiday plans cost more this year. Overall prices rose 3.7% from November 2025 to November 2026, but some holiday costs rose much faster.\n\n1. Airline fares: +29.7%\n2. Gasoline: +22.2%\n3. Toys: +8.7%\n4. Eating out: +3.9%\n\nHypothetical examples: a $300 flight from last year would cost about $389 at that rate, and a $40 tank of gas about $49. One bit of good news: gas prices fell 8.6% in November alone (seasonally adjusted). Set a holiday budget before you book or shop.\n\nData: U.S. Bureau of Labor Statistics, Consumer Price Index for November 2026 (released Dec. 10, 2026), 12-month changes, not seasonally adjusted.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #inflation #holidaybudget #moneytips #studentfinance",
+   "sources": [
+    {
+     "title": "Consumer Price Index - November 2026",
+     "publisher": "U.S. Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+     "date": "2026-12-10"
+    }
+   ],
+   "recheck": "None: CPI figures are final for this release (next CPI Jan. 13, 2027)."
+  }
+ ]
+}

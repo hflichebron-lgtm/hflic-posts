@@ -1,0 +1,192 @@
+{
+ "id": "adobe-subscriptions",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Adobe Reports Record Q4 and Fiscal 2026 Revenue (Form 8-K, Exhibit 99.1)",
+   "publisher": "Adobe Inc. via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000796343/000079634326000177/adbeex991q426.htm",
+   "date": "2026-12-09"
+  }
+ ],
+ "recheck": "",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Adobe Q4 2026",
+   "kicker": "Technology and business",
+   "title": "Adobe made $6.87B",
+   "highlight": "$6.87B",
+   "sub": "Almost all of it from subscriptions.",
+   "sub_html": "Almost all of it from <b>subscriptions</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Adobe made six point eight seven billion dollars in three months.",
+     "show": "Adobe made $6.87 billion in three months."
+    },
+    {
+     "voice": "michael",
+     "say": "And almost all of it came from subscriptions.",
+     "show": "And almost all of it came from subscriptions."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Subscriptions",
+   "value": 97,
+   "suffix": "%",
+   "label": "of revenue",
+   "note": "$6,675M of $6,866M, Q4 fiscal 2026",
+   "cues": {
+    "value": "ninety"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "About ninety seven percent of revenue was subscriptions.",
+     "show": "About 97% of revenue was subscriptions."
+    },
+    {
+     "voice": "michael",
+     "say": "Think Photoshop, Acrobat and Premiere, paid every month or year.",
+     "show": "Think Photoshop, Acrobat and Premiere, paid every month or year."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Subscription revenue by customer",
+   "items": [
+    [
+     "Creative and marketing pros",
+     4.7,
+     "$4.70B"
+    ],
+    [
+     "Business pros and consumers",
+     1.95,
+     "$1.95B"
+    ]
+   ],
+   "max": 5.5,
+   "source": "Adobe Q4 fiscal 2026 results",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Creative and marketing pros paid four point seven billion dollars.",
+     "show": "Creative and marketing pros paid $4.7 billion."
+    },
+    {
+     "voice": "heart",
+     "say": "Business pros and everyday users paid one point nine five billion.",
+     "show": "Business pros and everyday users paid $1.95 billion."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Profit",
+   "value": 27,
+   "suffix": "¢",
+   "label": "profit per $1 of sales",
+   "note": "$1.87B net income, Q4 fiscal 2026",
+   "cues": {
+    "value": "twenty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Profit was one point eight seven billion dollars.",
+     "show": "Profit was $1.87 billion."
+    },
+    {
+     "voice": "michael",
+     "say": "That's about twenty seven cents of every dollar.",
+     "show": "That's about 27 cents of every dollar."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "AI tools",
+   "value": 450,
+   "prefix": "$",
+   "suffix": "M+",
+   "label": "AI-first revenue in fiscal 2026",
+   "note": "More than triple the year before",
+   "cues": {
+    "value": "four"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Its AI-first products brought in over four hundred fifty million dollars this year.",
+     "show": "Its AI-first products brought in over $450 million this year."
+    },
+    {
+     "voice": "heart",
+     "say": "That's more than triple last year.",
+     "show": "That's more than triple last year."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Next year's forecast",
+   "value": 3,
+   "suffix": "%",
+   "label": "expected recurring revenue growth",
+   "note": "Company forecast for fiscal 2027. Was 9.5% this year.",
+   "cues": {
+    "value": "three"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "But Adobe expects recurring revenue to grow only about three percent next year.",
+     "show": "But Adobe expects recurring revenue to grow only about 3% next year."
+    },
+    {
+     "voice": "michael",
+     "say": "This year it grew nine point five percent.",
+     "show": "This year it grew 9.5%."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Subscriptions turn one sale into money every month.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business facts like this",
+   "source": "Data: Adobe Q4 fiscal 2026 results, Dec. 9, 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Follow H Flick for more business facts like this.",
+     "show": "Follow HFLIC for more business facts like this."
+    },
+    {
+     "voice": "heart",
+     "say": "And send this to the friend who edits everything in Photoshop.",
+     "show": "And send this to the friend who edits everything in Photoshop."
+    }
+   ]
+  }
+ ]
+}
