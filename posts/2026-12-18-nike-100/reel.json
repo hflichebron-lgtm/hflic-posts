@@ -1,0 +1,192 @@
+{
+ "id": "nike-100",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "NIKE, Inc. Reports Fiscal 2027 Second Quarter Results (Form 8-K, Exhibit 99.1)",
+   "publisher": "NIKE, Inc. via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000320187/000032018726000222/q2fy27exhibit991er.htm",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "NIKE 2026 Form 10-K, accounting policies (expense definitions)",
+   "publisher": "NIKE, Inc. via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/320187/000032018726000088/R32.htm",
+   "date": "2026-07-15"
+  }
+ ],
+ "recheck": "None: quarter results were released Dec. 17, 2026.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Nike results, Dec. 17, 2026",
+   "kicker": "Business breakdown",
+   "title": "Nike keeps $5 per $100",
+   "highlight": "$5",
+   "sub": "Where does the other $95 go?",
+   "sub_html": "Where does <b>the other $95</b> go?",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Nike sold eleven billion dollars of gear in three months, and kept about five of every hundred.",
+     "show": "Nike sold $11 billion of gear in three months, and kept about $5 of every $100."
+    },
+    {
+     "voice": "michael",
+     "say": "Here's where the other ninety five goes.",
+     "show": "Here's where the other $95 goes."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Making the product",
+   "value": 59,
+   "prefix": "$",
+   "label": "of every $100",
+   "note": "Cost of sales: $6.5B",
+   "cues": {
+    "value": "fifty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "About fifty nine dollars covers making, shipping and storing the shoes and clothes.",
+     "show": "About $59 covers making, shipping and storing the shoes and clothes."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Overhead",
+   "value": 23,
+   "prefix": "$",
+   "label": "of every $100",
+   "note": "Wages, rent and more: $2.5B",
+   "cues": {
+    "value": "twenty"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "About twenty three goes to overhead, like wages and rent.",
+     "show": "About $23 goes to overhead, like wages and rent."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Marketing",
+   "value": 10,
+   "prefix": "$",
+   "label": "of every $100",
+   "note": "Brand and sports marketing: $1.15B",
+   "cues": {
+    "value": "ten"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "About ten goes to marketing. That's over a billion dollars in one quarter.",
+     "show": "About $10 goes to marketing. That's over $1 billion in one quarter."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "What's left",
+   "value": 5,
+   "prefix": "$",
+   "label": "profit per $100",
+   "note": "After $3 for taxes and other costs",
+   "cues": {
+    "value": "five"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Taxes and other costs take about three. That leaves about five dollars of profit.",
+     "show": "Taxes and other costs take about $3. That leaves about $5 of profit."
+    },
+    {
+     "voice": "heart",
+     "say": "A year ago, it was about six.",
+     "show": "A year ago, it was about $6."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Nike sales by region",
+   "items": [
+    [
+     "Greater China",
+     29,
+     "-29%"
+    ],
+    [
+     "Europe, Middle East, Africa",
+     12,
+     "-12%"
+    ],
+    [
+     "North America",
+     8,
+     "-8%"
+    ],
+    [
+     "Asia Pacific, Latin America",
+     3,
+     "-3%"
+    ]
+   ],
+   "max": 34,
+   "source": "Nike Q2 fiscal 2027, change from a year earlier",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "And Nike is shrinking right now. Total sales fell eleven percent.",
+     "show": "And Nike is shrinking right now. Total sales fell 11%."
+    },
+    {
+     "voice": "heart",
+     "say": "Every region was down. Greater China dropped twenty nine percent.",
+     "show": "Every region was down. Greater China dropped 29%."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Big sales don't always mean big profit.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business breakdowns like this",
+   "source": "Data: Nike Q2 fiscal 2027 results, SEC filing",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more business breakdowns like this.",
+     "show": "Follow HFLIC for more business breakdowns like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend with too many sneakers.",
+     "show": "And send this to the friend with too many sneakers."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-18",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "gift-card-rules",
+   "date": "2026-12-18",
+   "day": "Friday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "Financial protection and relationships",
+   "format": "Explainer",
+   "folder": "posts/2026-12-18-gift-card-rules",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "CFPB and FTC rules",
+     "kicker": "Holiday money",
+     "title": "3 gift card rules to know this holiday",
+     "sub": "39% of holiday shoppers plan to give one this year (NRF, Nov. 2026)."
+    },
+    {
+     "type": "text",
+     "heading": "Your money has to last",
+     "big": "5 years minimum",
+     "body": [
+      "Federal rules say the money on a store or bank gift card can't expire for at least 5 years after it's issued or last loaded.",
+      "Watch out: free promo cards, like a \"spend $50, get $10\" bonus, can expire sooner. Check the date."
+     ],
+     "source": "CFPB, Regulation E, section 1005.20"
+    },
+    {
+     "type": "text",
+     "heading": "Fees can shrink it",
+     "big": "After 12 months",
+     "body": [
+      "If a card sits unused for a year, the company can charge an inactivity fee, up to once a month. Check the card for its fee terms.",
+      "Example (hypothetical): a $50 card with a $3 monthly fee drops to $20 after 10 fees."
+     ],
+     "source": "CFPB, Regulation E, section 1005.20"
+    },
+    {
+     "type": "text",
+     "heading": "Never pay with one",
+     "big": "$154.1M lost",
+     "body": [
+      "That's what people reported losing to fraud paid with gift and reload cards in the first half of 2026.",
+      "If a \"boss\" or caller wants gift card numbers as payment, it's a scam. Report it to the card company and ReportFraud.ftc.gov."
+     ],
+     "source": "FTC; FTC data via Detroit Free Press, Oct. 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Spend gift cards soon, keep the receipt, and never use one to pay a stranger."
+    }
+   ],
+   "caption": "Getting or giving a gift card this month? 39% of holiday shoppers plan to give one, and total gift card spending is expected to reach $26.8 billion. Three things to know before it ends up in a drawer.\n\n1. Under federal rules, the money on a store or bank-issued gift card has to last at least 5 years from the day it was issued or last loaded. Free promo and bonus cards are different: they can expire sooner.\n2. Inactivity fees are allowed only after 12 months without use, at most one a month, and the card has to disclose them. Hypothetical example: 10 monthly fees of $3 turn an unused $50 card into $20. Some states add stronger protections.\n3. Gift cards are for gifts, never for payments. If someone tells you to pay them with a gift card, it's a scam. People reported losing $154.1 million to fraud paid with gift and reload cards in the first half of 2026.\n\nKeep the card and the receipt, and use the balance soon.\n\nData: CFPB Regulation E, FTC, National Retail Federation (Nov. 19, 2026), FTC loss data as reported by the Detroit Free Press (Oct. 22, 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #giftcards #scamawareness #moneytips #studentfinance",
+   "sources": [
+    {
+     "title": "12 CFR 1005.20 Requirements for gift cards and gift certificates (Regulation E)",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/20/",
+     "date": "accessed 2026-12-17"
+    },
+    {
+     "title": "Avoiding and Reporting Gift Card Scams",
+     "publisher": "Federal Trade Commission",
+     "url": "https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams",
+     "date": "modified 2026-06-09"
+    },
+    {
+     "title": "183 Million Consumers Expected to Shop During Thanksgiving Weekend",
+     "publisher": "National Retail Federation",
+     "url": "https://cdn.nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend",
+     "date": "2026-11-19"
+    },
+    {
+     "title": "Gift card scams on the rise (FTC Consumer Sentinel data)",
+     "publisher": "Detroit Free Press via Yahoo News",
+     "url": "https://www.yahoo.com/news/us/articles/gift-card-scams-rise-crooks-110104000.html",
+     "date": "2026-10-22"
+    }
+   ],
+   "recheck": "None expected before posting."
+  }
+ ]
+}
