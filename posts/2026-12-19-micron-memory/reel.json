@@ -1,0 +1,227 @@
+{
+ "id": "micron-memory",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Micron Technology Reports Results for the First Quarter of Fiscal 2027 (Form 8-K, Exhibit 99.1)",
+   "publisher": "Micron via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Micron Form 10-Q for the quarter ended Dec. 3, 2026",
+   "publisher": "Micron via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000044/mu-20261203.htm",
+   "date": "2026-12"
+  },
+  {
+   "title": "Micron fiscal 2023 fourth quarter and full year results (Form 8-K, Exhibit 99.1)",
+   "publisher": "Micron via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312523000051/a2023q4ex991-pressrelease.htm",
+   "date": "2023-09-27"
+  }
+ ],
+ "recheck": "None: quarter results were released Dec. 17, 2026.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Micron results, Dec. 17, 2026",
+   "kicker": "Business breakdown",
+   "title": "Micron made $47B",
+   "highlight": "$47B",
+   "sub": "3-month profit. A year ago: $5B",
+   "sub_html": "3-month profit. A year ago: <b>$5B</b>",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Micron made forty seven billion dollars of profit in three months.",
+     "show": "Micron made $47 billion of profit in three months."
+    },
+    {
+     "voice": "michael",
+     "say": "A year ago, it made about five. Here's what changed.",
+     "show": "A year ago, it made about $5 billion. Here's what changed."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "Micron makes memory chips",
+   "items": [
+    "For phones",
+    "For laptops",
+    "For AI servers"
+   ],
+   "cues": {
+    "items": [
+     "phones",
+     "laptops",
+     "servers"
+    ]
+   },
+   "source": "Micron Form 10-Q, Dec. 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Micron makes memory chips. They hold the data in phones, laptops and A I servers.",
+     "show": "Micron makes memory chips. They hold the data in phones, laptops and AI servers."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "3 months of sales",
+   "items": [
+    [
+     "A year ago",
+     13.6,
+     "$13.6B"
+    ],
+    [
+     "Now",
+     63.6,
+     "$63.6B"
+    ]
+   ],
+   "max": 70,
+   "source": "Micron, quarters ended Nov. 27, 2025 and Dec. 3, 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Sales jumped from about fourteen billion dollars to almost sixty four billion.",
+     "show": "Sales jumped from about $14 billion to almost $64 billion."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Price did most of it",
+   "items": [
+    [
+     "Average price",
+     250,
+     "about +250%"
+    ],
+    [
+     "Amount shipped",
+     22,
+     "low 20s %"
+    ]
+   ],
+   "max": 280,
+   "source": "Micron DRAM memory, change from a year earlier",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "But it didn't ship five times more memory. It shipped just over twenty percent more.",
+     "show": "But it didn't ship five times more memory. It shipped just over 20% more."
+    },
+    {
+     "voice": "michael",
+     "say": "The average price went up about two hundred fifty percent.",
+     "show": "The average price went up about 250%."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Hypothetical example",
+   "value": 35,
+   "prefix": "$",
+   "label": "for a $10 chip",
+   "note": "A 250% increase is 3.5 times the price",
+   "cues": {
+    "value": "thirty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "So a ten dollar chip would cost about thirty five dollars now.",
+     "show": "So a $10 chip would cost about $35 now."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "Supply and demand",
+   "items": [
+    "AI needs lots of memory",
+    "Supply can't keep up",
+    "So prices jump"
+   ],
+   "cues": {
+    "items": [
+     "memory",
+     "keep",
+     "prices"
+    ]
+   },
+   "source": "Micron Form 10-Q, Dec. 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Why? A I data centers need lots of memory, and chip makers can't keep up.",
+     "show": "Why? AI data centers need lots of memory, and chip makers can't keep up."
+    },
+    {
+     "voice": "heart",
+     "say": "When supply is tight, prices jump.",
+     "show": "When supply is tight, prices jump."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "It can flip",
+   "value": 5.8,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "lost in fiscal 2023",
+   "note": "Same company, about 3 years earlier",
+   "cues": {
+    "value": "five"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "It can flip, too. In fiscal twenty twenty three, Micron lost five point eight billion.",
+     "show": "It can flip, too. In fiscal 2023, Micron lost $5.8 billion."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Tight supply and high demand push prices up.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business breakdowns like this",
+   "source": "Data: Micron SEC filings, Dec. 2026 and Sept. 2023",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more business breakdowns like this.",
+     "show": "Follow HFLIC for more business breakdowns like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to a friend who's shopping for a laptop.",
+     "show": "And send this to a friend who's shopping for a laptop."
+    }
+   ]
+  }
+ ]
+}

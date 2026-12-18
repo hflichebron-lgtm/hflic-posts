@@ -1,0 +1,123 @@
+{
+ "date": "2026-12-19",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "car-costs",
+   "date": "2026-12-19",
+   "day": "Saturday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Everyday financial decisions",
+   "format": "Top 4",
+   "folder": "posts/2026-12-19-car-costs",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "AAA, Sept. 2026",
+     "kicker": "Car costs",
+     "title": "A new car costs $1,072 a month",
+     "sub": "The 4 biggest pieces, ranked by average cost per year."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Depreciation",
+     "big": "$4,422",
+     "body": [
+      "This is the value a car loses each year. There's no bill for it, so it's easy to miss.",
+      "You feel it when you sell or trade in. It's about a third of the total cost."
+     ],
+     "source": "AAA Your Driving Costs, Sept. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#2 Fuel",
+     "big": "$2,595",
+     "body": [
+      "That's 17.3 cents a mile at 15,000 miles a year, or about $216 a month.",
+      "Drive less and this shrinks. At 10,000 miles, the same rate comes to $1,730."
+     ],
+     "source": "AAA Your Driving Costs, Sept. 2026. Regular gas at $4.152 a gallon."
+    },
+    {
+     "type": "text",
+     "heading": "#3 Insurance",
+     "big": "$2,098",
+     "body": [
+      "That's full coverage for a driver with over 6 years of experience and no accidents.",
+      "New to driving? Your price could be very different. Get a quote before you buy."
+     ],
+     "source": "AAA Your Driving Costs, Sept. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#4 Upkeep",
+     "big": "$1,755",
+     "body": [
+      "Maintenance, repairs and tires average 11.7 cents a mile, or about $146 a month.",
+      "Repairs don't arrive in neat monthly bills, so set some money aside each month."
+     ],
+     "source": "AAA Your Driving Costs, Sept. 2026. At 15,000 miles a year."
+    },
+    {
+     "type": "chart",
+     "heading": "$12,863 a year",
+     "items": [
+      [
+       "Depreciation",
+       4422,
+       "$4,422"
+      ],
+      [
+       "Fuel",
+       2595,
+       "$2,595"
+      ],
+      [
+       "Insurance",
+       2098,
+       "$2,098"
+      ],
+      [
+       "Upkeep",
+       1755,
+       "$1,755"
+      ],
+      [
+       "Loan interest",
+       1184,
+       "$1,184"
+      ],
+      [
+       "License, registration, taxes",
+       802,
+       "$802"
+      ]
+     ],
+     "note": "Average new car, 15,000 miles a year. Rounded.",
+     "source": "AAA Your Driving Costs, Sept. 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Before you buy a car, add up the yearly cost, not only the monthly payment."
+    }
+   ],
+   "caption": "The sticker price is only the start. AAA estimates that owning and driving a new car costs $12,863 a year on average in 2026, or about $1,072 a month. Here are the 4 biggest pieces:\n\n1. Depreciation (lost value): $4,422 a year\n2. Fuel: about $2,595\n3. Insurance: $2,098\n4. Maintenance, repairs and tires: about $1,755\n\nLoan interest ($1,184) and license, registration and taxes ($802) make up the rest. Size matters too: a small sedan averages about 62 cents a mile, and a half-ton pickup about $1.10.\n\nThese are averages for new cars kept 5 years and driven 15,000 miles a year. The insurance figure assumes an experienced driver with no accidents, so get your own quote. Save this for when you're car shopping.\n\nData: AAA Your Driving Costs 2026 (Sept. 15, 2026). Fuel and maintenance are AAA's per-mile averages times 15,000 miles. Parts don't add exactly to the total because of rounding.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #carbuying #budgeting #moneytips #studentfinance",
+   "sources": [
+    {
+     "title": "Your Driving Costs 2026 fact sheet",
+     "publisher": "AAA",
+     "url": "https://newsroom.aaa.com/wp-content/uploads/2026/09/AAA_YDC-Fact-Sheet_2026.pdf",
+     "date": "2026-09-15"
+    },
+    {
+     "title": "New Vehicle Ownership Costs Hit $12,863 Annually",
+     "publisher": "AAA",
+     "url": "https://newsroom.acg.aaa.com/new-vehicle-ownership-costs-hit-12863-annually/",
+     "date": "2026-09-15"
+    }
+   ],
+   "recheck": "None: annual AAA study. The fuel figure uses AAA's 12-month average gas price ($4.152), not today's price."
+  }
+ ]
+}
