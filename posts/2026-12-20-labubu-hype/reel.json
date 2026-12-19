@@ -1,0 +1,260 @@
+{
+ "id": "labubu-hype",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Latest Business Update for the Third Quarter of 2026",
+   "publisher": "Pop Mart International Group",
+   "url": "https://prod-out-res.popmart.com/cms/LATEST_BUSINESS_UPDATE_FOR_THE_THIRD_QUARTER_OF_2026_c437e22e46.pdf",
+   "date": "2026-10-27"
+  },
+  {
+   "title": "Latest Business Update for the Third Quarter of 2025",
+   "publisher": "Pop Mart International Group",
+   "url": "https://prod-out-res.popmart.com/cms/LATEST_BUSINESS_UPDATE_FOR_THE_THIRD_QUARTER_OF_2025_7810df8cc8.pdf",
+   "date": "2025-10-21"
+  },
+  {
+   "title": "Interim Report 2026",
+   "publisher": "Pop Mart International Group",
+   "url": "https://prod-out-res.popmart.com/cms/2026_INTERIM_REPORT_3ca5b69bf8.pdf",
+   "date": "2026-08"
+  },
+  {
+   "title": "Can Pop Mart sustain growth as the Labubu craze fades?",
+   "publisher": "Inside Retail Asia",
+   "url": "https://insideretail.asia/2026/10/30/can-pop-mart-sustain-growth-as-the-labubu-craze-fades/",
+   "date": "2026-10-30"
+  },
+  {
+   "title": "Pop Mart pricks Labubu's resale bubble in bid to outlast the hype",
+   "publisher": "KrASIA",
+   "url": "https://www.kr-asia.com/pop-mart-pricks-labubus-resale-bubble-in-bid-to-outlast-the-hype",
+   "date": "2025-09-15"
+  },
+  {
+   "title": "Pop Mart's bubble bursts with fading Labubu craze",
+   "publisher": "Bamboo Works",
+   "url": "https://thebambooworks.com/pop-marts-bubble-bursts-with-fading-labubu-craze/",
+   "date": "2026-10"
+  }
+ ],
+ "recheck": "None: Q3 figures were released Oct. 27, 2026 (unaudited ranges).",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Pop Mart update, Oct. 27, 2026",
+   "kicker": "Hype check",
+   "title": "Labubu hype is fading",
+   "highlight": "Labubu",
+   "sub": "Pop Mart sales: down 45-50%",
+   "sub_html": "Pop Mart sales: <b>down 45-50%</b>",
+   "cues": {
+    "sub": "nearly"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "The company behind Labubu says its summer sales fell by nearly half from a year ago.",
+     "show": "The company behind Labubu says its summer sales fell by nearly half from a year ago."
+    },
+    {
+     "voice": "michael",
+     "say": "The year before, they more than tripled. What happened?",
+     "show": "The year before, they more than tripled. What happened?"
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "If summer 2024 sales were $100",
+   "items": [
+    [
+     "Summer 2024",
+     100,
+     "$100"
+    ],
+    [
+     "Summer 2025",
+     348,
+     "about $350"
+    ],
+    [
+     "Summer 2026",
+     182,
+     "about $180"
+    ]
+   ],
+   "max": 380,
+   "source": "July to Sept. Pop Mart updates, Oct. 2025 and Oct. 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Picture one hundred dollars of sales in summer twenty twenty four.",
+     "show": "Picture $100 of sales in summer 2024."
+    },
+    {
+     "voice": "heart",
+     "say": "A year later, that was about three hundred fifty. This summer, about one hundred eighty.",
+     "show": "A year later, that was about $350. This summer, about $180."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "The hype stage",
+   "items": [
+    "Scarce supply",
+    "Resold for way more",
+    "So resellers bought too"
+   ],
+   "cues": {
+    "items": [
+     "scarce",
+     "resold",
+     "resellers"
+    ]
+   },
+   "source": "KrASIA, Inside Retail Asia, Bamboo Works",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "At the peak, Labubus were scarce, and they often resold for way above store price.",
+     "show": "At the peak, Labubus were scarce, and they often resold for way above store price."
+    },
+    {
+     "voice": "michael",
+     "say": "So resellers were buying them too.",
+     "show": "So resellers were buying them too."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Then supply went up",
+   "value": 10,
+   "suffix": "x",
+   "label": "the plush output",
+   "note": "Over 10 times the year before (Aug. 2025)",
+   "source": "KrASIA, Sept. 2025",
+   "cues": {
+    "value": "ten"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Then Pop Mart raised its plush toy output more than ten times.",
+     "show": "Then Pop Mart raised its plush toy output more than 10 times."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "Resale prices sank",
+   "items": [
+    "Many fell by over half",
+    "Some sold below retail",
+    "Resellers lost a reason to buy"
+   ],
+   "cues": {
+    "items": [
+     "half",
+     "below",
+     "resellers"
+    ]
+   },
+   "source": "Inside Retail Asia, Oct. 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Resale prices on many models fell by more than half. Some sold below the store price.",
+     "show": "Resale prices on many models fell by more than half. Some sold below the store price."
+    },
+    {
+     "voice": "heart",
+     "say": "So resellers had less reason to buy.",
+     "show": "So resellers had less reason to buy."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Sales in the Americas",
+   "value": 70,
+   "prefix": "-",
+   "suffix": "%",
+   "label": "or more in a year",
+   "note": "Pop Mart's range: down 70% to 75%",
+   "cues": {
+    "value": "seventy"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "In the Americas, Pop Mart's sales dropped at least seventy percent.",
+     "show": "In the Americas, Pop Mart's sales dropped at least 70%."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "Before you buy hype",
+   "numbered": true,
+   "items": [
+    "Want it if nobody else did?",
+    "Still want it in a year?"
+   ],
+   "cues": {
+    "items": [
+     "nobody",
+     "year"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Before you buy the next big thing, ask two questions.",
+     "show": "Before you buy the next big thing, ask two questions."
+    },
+    {
+     "voice": "heart",
+     "say": "Would I want it if nobody else did? And would I still want it in a year?",
+     "show": "Would I want it if nobody else did? And would I still want it in a year?"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Buy it because you like it. Resale prices can drop fast.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: Pop Mart (unaudited), KrASIA, Inside Retail Asia",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "heart",
+     "say": "And send this to a friend with a Labubu on their backpack.",
+     "show": "And send this to a friend with a Labubu on their backpack."
+    }
+   ]
+  }
+ ]
+}
