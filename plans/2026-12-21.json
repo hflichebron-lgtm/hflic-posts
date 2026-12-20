@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-21",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "federal-revenue",
+   "date": "2026-12-21",
+   "day": "Monday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Economic policy and global events",
+   "format": "Top 3",
+   "folder": "posts/2026-12-21-federal-revenue",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "CBO, Nov. 2026",
+     "kicker": "Federal budget",
+     "title": "Where the government got $5.4 trillion",
+     "sub": "The 3 biggest sources of federal money in fiscal 2026, ranked by dollars collected."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Individual income taxes",
+     "big": "$2.85T",
+     "body": [
+      "About $53 of every $100 the government collected. It rose 7.1% from 2025.",
+      "The standard deduction means most single filers owe no federal income tax on their first $16,100 in 2026."
+     ],
+     "source": "CBO Monthly Budget Review, Nov. 2026. IRS, Oct. 2025."
+    },
+    {
+     "type": "text",
+     "heading": "#2 Payroll taxes",
+     "big": "$1.81T",
+     "body": [
+      "About $34 of every $100. These fund Social Security and Medicare.",
+      "You pay 7.65% of every paycheck: 6.2% plus 1.45%. Earn $500 and $38.25 goes here. Your employer pays the same."
+     ],
+     "source": "CBO, Nov. 2026. IRS Topic 751."
+    },
+    {
+     "type": "text",
+     "heading": "#3 Corporate income taxes",
+     "big": "$381B",
+     "body": [
+      "About $7 of every $100. It fell 15.6% from 2025.",
+      "CBO points to a one-time tax on foreign profits winding down and the 2025 tax law's larger deductions for some investments."
+     ],
+     "source": "CBO Monthly Budget Review, Nov. 2026"
+    },
+    {
+     "type": "chart",
+     "heading": "Every $100 collected",
+     "items": [
+      ["Individual income taxes", 52.7, "$53"],
+      ["Payroll taxes", 33.5, "$34"],
+      ["Corporate income taxes", 7.1, "$7"],
+      ["Other receipts", 3.5, "$4"],
+      ["Customs duties (tariffs)", 3.2, "$3"]
+     ],
+     "note": "Fiscal 2026: Oct. 2025 to Sept. 2026. Rounded.",
+     "source": "CBO Monthly Budget Review, Nov. 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "About $86 of every $100 came from individual income and payroll taxes. Your pay stub shows your share."
+    }
+   ],
+   "caption": "The federal government collected $5.4 trillion in fiscal 2026 (October 2025 through September 2026). Here are the 3 biggest sources:\n\n1. Individual income taxes: $2.85 trillion, about $53 of every $100\n2. Payroll taxes for Social Security and Medicare: $1.81 trillion, about $34\n3. Corporate income taxes: $381 billion, about $7\n\nCustoms duties, including tariffs, brought in $173 billion, down 11%. Spending was $7.4 trillion, so the deficit was about $2.0 trillion.\n\nFirst job? You pay 7.65% of each paycheck in payroll taxes (6.2% for Social Security and 1.45% for Medicare), and your employer pays the same. On a $500 paycheck, that's $38.25. Save this for when you read your first pay stub.\n\nData: Congressional Budget Office, Monthly Budget Review: Summary for Fiscal Year 2026 (Nov. 9, 2026). IRS Topic 751 and IRS 2026 inflation adjustments.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #taxes #federalbudget #economics #firstjob",
+   "sources": [
+    {
+     "title": "Monthly Budget Review: Summary for Fiscal Year 2026",
+     "publisher": "Congressional Budget Office",
+     "url": "https://www.cbo.gov/system/files/2026-11/61986-MBR.pdf",
+     "date": "2026-11-09"
+    },
+    {
+     "title": "Topic no. 751, Social Security and Medicare withholding rates",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/taxtopics/tc751",
+     "date": "2026-12-17"
+    },
+    {
+     "title": "IRS releases tax inflation adjustments for tax year 2026",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+     "date": "2025-10-09"
+    }
+   ],
+   "recheck": "None: final fiscal 2026 totals from CBO (Nov. 9, 2026). Treasury's final statement may differ slightly from CBO's estimates."
+  }
+ ]
+}

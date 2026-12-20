@@ -1,0 +1,231 @@
+{
+ "id": "franchise-cost",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Franchise Information and Opportunities",
+   "publisher": "Chick-fil-A",
+   "url": "https://www.chick-fil-a.com/franchise",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "What you need to know about becoming a Chick-fil-A franchisee",
+   "publisher": "Chick-fil-A",
+   "url": "https://chick-fil-a.com/press-room/myths-about-becoming-a-chick-fil-a-operator",
+   "date": "2026-12-20"
+  },
+  {
+   "title": "The cost of franchise ownership",
+   "publisher": "McDonald's USA",
+   "url": "https://www.mcdonalds.com/us/en-us/us-franchising/costs.html",
+   "date": "2026-12-20"
+  }
+ ],
+ "recheck": "Franchise requirements on the Chick-fil-A and McDonald's pages can change; recheck that the $10,000 fee and the $750,000 and $100,000 figures are still listed.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Franchise pages, Dec. 2026",
+   "kicker": "Startup costs",
+   "title": "$10K vs $750K",
+   "highlight": "$10K",
+   "sub": "What two famous chains ask for up front",
+   "sub_html": "What two famous chains ask for <b>up front</b>",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "To run a Chick-fil-A, the franchise fee is ten thousand dollars.",
+     "show": "To run a Chick-fil-A, the franchise fee is $10,000."
+    },
+    {
+     "voice": "michael",
+     "say": "McDonald's wants you to have seven hundred fifty thousand. Why the gap?",
+     "show": "McDonald's wants you to have $750,000. Why the gap?"
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Chick-fil-A",
+   "value": 10000,
+   "prefix": "$",
+   "label": "initial franchise fee",
+   "note": "Your own money: not gifted, not borrowed",
+   "cues": {
+    "value": "ten"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Chick-fil-A's starting fee is ten thousand dollars.",
+     "show": "Chick-fil-A's starting fee is $10,000."
+    },
+    {
+     "voice": "michael",
+     "say": "And it has to be your own money. No gifts, no loans.",
+     "show": "And it has to be your own money. No gifts, no loans."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "The catch",
+   "numbered": true,
+   "items": [
+    "The total cost is higher",
+    "Full-time and hands-on",
+    "Thousands apply each year"
+   ],
+   "cues": {
+    "items": [
+     "total",
+     "full",
+     "Thousands"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Chick-fil-A says the total investment goes beyond that fee.",
+     "show": "Chick-fil-A says the total investment goes beyond that fee."
+    },
+    {
+     "voice": "michael",
+     "say": "You run the restaurant yourself, full time and hands on.",
+     "show": "You run the restaurant yourself, full time and hands on."
+    },
+    {
+     "voice": "heart",
+     "say": "Thousands apply each year for relatively few spots.",
+     "show": "Thousands apply each year for relatively few spots."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "McDonald's",
+   "value": 750,
+   "prefix": "$",
+   "label": "of your own money",
+   "note": "Typical minimum, not borrowed",
+   "cues": {
+    "value": "seven"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "McDonald's usually wants at least seven hundred fifty thousand dollars of your own money.",
+     "show": "McDonald's usually wants at least $750,000 of your own money."
+    },
+    {
+     "voice": "heart",
+     "say": "It also recommends one hundred thousand in working capital per restaurant.",
+     "show": "It also recommends $100,000 in working capital per restaurant."
+    }
+   ],
+   "suffix": "K"
+  },
+  {
+   "layout": "bars",
+   "heading": "Cash in the rules",
+   "items": [
+    [
+     "McDonald's: own funds",
+     750000,
+     "$750K"
+    ],
+    [
+     "McDonald's: working capital",
+     100000,
+     "$100K"
+    ],
+    [
+     "Chick-fil-A: franchise fee",
+     10000,
+     "$10K"
+    ]
+   ],
+   "max": 800000,
+   "source": "Chick-fil-A and McDonald's franchise pages",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "These aren't the same kind of number.",
+     "show": "These aren't the same kind of number."
+    },
+    {
+     "voice": "heart",
+     "say": "One is a fee. The other is money you must already have.",
+     "show": "One is a fee. The other is money you must already have."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "What a franchise is",
+   "numbered": false,
+   "items": [
+    "Use a famous brand",
+    "Follow its rules",
+    "Pay it fees"
+   ],
+   "cues": {
+    "items": [
+     "famous",
+     "rules",
+     "fees"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "A franchise lets you run a business under a famous name.",
+     "show": "A franchise lets you run a business under a famous name."
+    },
+    {
+     "voice": "michael",
+     "say": "You follow its rules and pay it fees. Profit isn't guaranteed.",
+     "show": "You follow its rules and pay it fees. Profit isn't guaranteed."
+    },
+    {
+     "voice": "heart",
+     "say": "One Chick-fil-A operator says it may not be profitable for the first few years.",
+     "show": "One Chick-fil-A operator says it may not be profitable for the first few years."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Before you start any business, know the full cost, not just the fee.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: Chick-fil-A and McDonald's U.S. franchise pages, Dec. 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend who wants to own a restaurant.",
+     "show": "And send this to the friend who wants to own a restaurant."
+    }
+   ]
+  }
+ ]
+}
