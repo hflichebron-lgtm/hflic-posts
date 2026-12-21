@@ -1,0 +1,209 @@
+{
+ "id": "holiday-returns",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "2027 State of Retail Returns (preview)",
+   "publisher": "National Retail Federation and ReturnPro",
+   "url": "https://nrf.com/research/2027-state-of-retail-returns",
+   "date": "2026-12-17"
+  },
+  {
+   "title": "Retailers Expect 19% of 2026 Holiday Sales to Come Back as Returns (Happy Returns, Returns Happen 2026)",
+   "publisher": "Supply Chain 24/7",
+   "url": "https://www.supplychain247.com/article/holiday-returns-fraud-happy-returns-2026/e_commerce",
+   "date": "2026-11-25"
+  }
+ ],
+ "recheck": "None: NRF preview figures published Dec. 17, 2026; full report due early January 2027.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "NRF survey, Dec. 17, 2026",
+   "kicker": "Holiday returns",
+   "title": "18.6% returned",
+   "highlight": "18.6%",
+   "sub": "of holiday sales, retailers expect",
+   "sub_html": "of holiday sales, <b>retailers expect</b>",
+   "cues": {
+    "sub": "holiday"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Stores expect almost one in five dollars of holiday sales to come back as returns.",
+     "show": "Stores expect almost one in five dollars of holiday sales to come back as returns."
+    },
+    {
+     "voice": "michael",
+     "say": "That's eighteen point six percent, from a new National Retail Federation survey.",
+     "show": "That's 18.6%, from a new National Retail Federation survey."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Holiday sales returned",
+   "items": [
+    [
+     "Last year",
+     16.8,
+     "16.8%"
+    ],
+    [
+     "This year",
+     18.6,
+     "18.6%"
+    ]
+   ],
+   "max": 20,
+   "source": "NRF and ReturnPro, retailer survey, Dec. 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Last year that number was sixteen point eight percent.",
+     "show": "Last year that number was 16.8%."
+    },
+    {
+     "voice": "heart",
+     "say": "This year, retailers expect eighteen point six.",
+     "show": "This year, retailers expect 18.6%."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "A return costs the store",
+   "value": 15,
+   "suffix": "%",
+   "label": "of the item's price",
+   "note": "About $15 on a $100 sweater",
+   "source": "NRF and ReturnPro, Dec. 2026",
+   "cues": {
+    "value": "fifteen"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Handling a return costs a store about fifteen percent of the item's price.",
+     "show": "Handling a return costs a store about 15% of the item's price."
+    },
+    {
+     "voice": "michael",
+     "say": "On a one hundred dollar sweater, that's about fifteen dollars.",
+     "show": "On a $100 sweater, that's about $15."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "How stores are changing",
+   "items": [
+    "46%: longer return windows",
+    "37%: stricter tag rules",
+    "31%: sale items final"
+   ],
+   "cues": {
+    "items": [
+     "longer",
+     "tag",
+     "final"
+    ]
+   },
+   "source": "NRF and ReturnPro, share of retailers, Dec. 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Forty six percent of retailers are giving shoppers longer to return.",
+     "show": "46% of retailers are giving shoppers longer to return."
+    },
+    {
+     "voice": "michael",
+     "say": "But thirty seven percent want tags and receipts, and thirty one percent made sale items final.",
+     "show": "But 37% want tags and receipts, and 31% made sale items final."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Some stores charge a fee",
+   "value": 6,
+   "prefix": "$",
+   "label": "average return fee",
+   "note": "At retailers that charge one",
+   "source": "Happy Returns survey, Nov. 2026",
+   "cues": {
+    "value": "six"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Some stores charge a return fee. Where they do, it averages about six dollars.",
+     "show": "Some stores charge a return fee. Where they do, it averages about $6."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "Before you return",
+   "numbered": true,
+   "items": [
+    "Find the deadline",
+    "Keep tags and receipt",
+    "Check for a fee"
+   ],
+   "cues": {
+    "items": [
+     "deadline",
+     "tags",
+     "fee"
+    ]
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Before you return a gift, check three things.",
+     "show": "Before you return a gift, check three things."
+    },
+    {
+     "voice": "heart",
+     "say": "The deadline, the tags and gift receipt, and whether there's a fee.",
+     "show": "The deadline, the tags and gift receipt, and whether there's a fee."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Check the return policy before the deadline.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: NRF and ReturnPro, Happy Returns",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "heart",
+     "say": "And send this to the friend who always loses the gift receipt.",
+     "show": "And send this to the friend who always loses the gift receipt."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-22",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "teen-tax-refund",
+   "date": "2026-12-22",
+   "day": "Tuesday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "First jobs and paychecks",
+   "format": "Step-by-step guide",
+   "folder": "posts/2026-12-22-teen-tax-refund",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "IRS, tax year 2026",
+     "kicker": "First jobs",
+     "title": "Had a part-time job? You may get money back.",
+     "sub": "How a tax refund works for working students."
+    },
+    {
+     "type": "text",
+     "heading": "The $16,100 rule",
+     "big": "$16,100",
+     "body": [
+      "That's the 2026 standard deduction for a single filer. If all your income is from a job, the first $16,100 isn't hit by federal income tax.",
+      "That holds even if your parents claim you as a dependent."
+     ],
+     "source": "IRS Rev. Proc. 2025-32. Dependents: earned income + $450, up to $16,100."
+    },
+    {
+     "type": "text",
+     "heading": "The refund math",
+     "big": "Example: $250",
+     "body": [
+      "Hypothetical: Maya earned $6,000 at a part-time job in 2026. Her employer withheld $250 in federal income tax.",
+      "Her deduction is $6,000 + $450 = $6,450, so she owes $0. If she files a return, the $250 comes back."
+     ],
+     "source": "Hypothetical example. IRS Rev. Proc. 2025-32."
+    },
+    {
+     "type": "text",
+     "heading": "What to do",
+     "big": "Watch for your W-2",
+     "body": [
+      "Employers must send it by Jan. 31. In 2027 that's a Sunday, so the deadline is Monday, Feb. 1.",
+      "The IRS says to file if you can get money back, even when you don't have to. The 7.65% for Social Security and Medicare is a separate tax."
+     ],
+     "source": "IRS employment tax due dates, Publication 501, Topic 751"
+    },
+    {
+     "type": "end",
+     "takeaway": "Tax taken out of your paychecks? File a return and get back what you didn't owe."
+    }
+   ],
+   "caption": "Worked a part-time job in 2026? If your employer took federal income tax out of your paychecks, some or all of it may come back to you.\n\nFor 2026, the standard deduction for a single filer is $16,100. If all your income is from a job, you owe no federal income tax on the first $16,100 you earn, even if your parents claim you as a dependent.\n\nHypothetical example: Maya earned $6,000 in 2026 and had $250 in federal income tax withheld. Her standard deduction is $6,000 + $450 = $6,450, so her taxable income is $0. She may not be required to file, but if she does, the $250 comes back.\n\nYour employer has to send your W-2 by Jan. 31. In 2027 that's a Sunday, so the deadline moves to Monday, Feb. 1. The 7.65% for Social Security and Medicare is a separate tax from income tax. State income tax rules depend on your state.\n\nData: IRS (Rev. Proc. 2025-32, Publication 501, Topic 751, employment tax due dates).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #taxrefund #firstjob #teenmoney #taxes",
+   "sources": [
+    {
+     "title": "Revenue Procedure 2025-32 (2026 inflation adjustments, sec. 4.14)",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf",
+     "date": "2025-10-09"
+    },
+    {
+     "title": "IRS releases tax inflation adjustments for tax year 2026 (IR-2025-103)",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill",
+     "date": "2025-10-09"
+    },
+    {
+     "title": "Publication 501, Dependents, Standard Deduction, and Filing Information",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/publications/p501",
+     "date": "2025 edition"
+    },
+    {
+     "title": "Topic no. 751, Social Security and Medicare withholding rates",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/taxtopics/tc751",
+     "date": "accessed 2026-12-21"
+    },
+    {
+     "title": "Employment tax due dates",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/businesses/small-businesses-self-employed/employment-tax-due-dates",
+     "date": "accessed 2026-12-21"
+    }
+   ],
+   "recheck": "None before posting: 2026 standard deduction and W-2 deadline are fixed."
+  }
+ ]
+}
