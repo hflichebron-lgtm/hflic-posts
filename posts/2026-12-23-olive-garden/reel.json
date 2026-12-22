@@ -1,0 +1,193 @@
+{
+ "id": "olive-garden",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Darden Restaurants Reports Fiscal 2027 Second Quarter Results (Form 8-K, Exhibit 99.1)",
+   "publisher": "Darden Restaurants, Inc. via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000940944/000094094426000079/exhibit991-q2fy27.htm",
+   "date": "2026-12-18"
+  }
+ ],
+ "recheck": "None: quarter results were released Dec. 18, 2026.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Darden results, Dec. 18, 2026",
+   "kicker": "Business breakdown",
+   "title": "Olive Garden made $1.45B in 3 months",
+   "highlight": "$1.45B",
+   "sub": "Its parent is much bigger.",
+   "sub_html": "Its parent is <b>much bigger</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Olive Garden brought in one point four five billion dollars in just three months.",
+     "show": "Olive Garden brought in $1.45 billion in just three months."
+    },
+    {
+     "voice": "michael",
+     "say": "And it's only one piece of the company that owns it.",
+     "show": "And it's only one piece of the company that owns it."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Darden Restaurants",
+   "value": 2233,
+   "label": "restaurants",
+   "note": "Olive Garden, LongHorn and more",
+   "cues": {
+    "value": "two"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "That company is Darden. It runs two thousand two hundred thirty three restaurants.",
+     "show": "That company is Darden. It runs 2,233 restaurants."
+    },
+    {
+     "voice": "michael",
+     "say": "Its total sales were three point two nine billion dollars, up six percent.",
+     "show": "Its total sales were $3.29 billion, up 6%."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Sales by brand",
+   "items": [
+    [
+     "Olive Garden",
+     1445,
+     "$1.45B"
+    ],
+    [
+     "LongHorn Steakhouse",
+     831,
+     "$831M"
+    ],
+    [
+     "Other brands",
+     674,
+     "$674M"
+    ],
+    [
+     "Fine dining",
+     337,
+     "$337M"
+    ]
+   ],
+   "max": 1600,
+   "source": "Darden Q2 fiscal 2027, Sept. to Nov. 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Olive Garden alone is about forty four percent of all sales.",
+     "show": "Olive Garden alone is about 44% of all sales."
+    },
+    {
+     "voice": "heart",
+     "say": "LongHorn Steakhouse is next at about a quarter.",
+     "show": "LongHorn Steakhouse is next at about a quarter."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Where the profit is",
+   "value": 53,
+   "suffix": "%",
+   "label": "of restaurant profit",
+   "note": "Segment profit, before company overhead",
+   "cues": {
+    "value": "fifty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "But Olive Garden earns fifty three percent of the profit from Darden's restaurants.",
+     "show": "But Olive Garden earns 53% of the profit from Darden's restaurants."
+    },
+    {
+     "voice": "michael",
+     "say": "It keeps about twenty two dollars of every hundred before company overhead.",
+     "show": "It keeps about $22 of every $100 before company overhead."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Per Olive Garden",
+   "value": 1.5,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "in sales, in 3 months",
+   "note": "$1.45B across 958 restaurants",
+   "cues": {
+    "value": "one"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "That's about one and a half million dollars per restaurant in three months.",
+     "show": "That's about $1.5 million per restaurant in three months."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "What Darden kept",
+   "value": 7.6,
+   "decimals": 2,
+   "prefix": "$",
+   "label": "profit per $100 of sales",
+   "note": "Net earnings: $251M",
+   "cues": {
+    "value": "seven"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "After food, wages, rent and taxes, Darden kept about seven dollars and sixty cents of every hundred.",
+     "show": "After food, wages, rent and taxes, Darden kept about $7.60 of every $100."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "One star brand can carry a whole company.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business breakdowns like this",
+   "source": "Data: Darden Q2 fiscal 2027 results, SEC filing",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more business breakdowns like this.",
+     "show": "Follow HFLIC for more business breakdowns like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend who always orders extra breadsticks.",
+     "show": "And send this to the friend who always orders extra breadsticks."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-23",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "account-limits",
+   "date": "2026-12-23",
+   "day": "Wednesday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Investing and wealth building",
+   "format": "Top 4",
+   "folder": "posts/2026-12-23-account-limits",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "IRS, 2027 limits",
+     "kicker": "Saving and investing",
+     "title": "4 tax-advantaged accounts, ranked by 2027 limit",
+     "sub": "The most you can put in each year under IRS rules, for people under 50."
+    },
+    {
+     "type": "text",
+     "heading": "#1 401(k)",
+     "big": "$25,500",
+     "body": [
+      "Up from $24,500 in 2026. It's the most you can put in from your own paychecks.",
+      "You can only use one through an employer that offers a plan. The same limit applies to 403(b) plans and the federal TSP."
+     ],
+     "source": "IRS IR-2026-136, Nov. 12, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#2 IRA",
+     "big": "$7,500",
+     "body": [
+      "Same as 2026. It can be a traditional IRA or a Roth IRA, and there's no age limit.",
+      "You can't put in more than you earned from work that year. Hypothetical: earn $3,000 at a summer job, and $3,000 is your max."
+     ],
+     "source": "IRS IR-2026-136. IRS IRA contribution limits."
+    },
+    {
+     "type": "text",
+     "heading": "#3 Trump Account",
+     "big": "$5,000",
+     "body": [
+      "For kids under 18. Family and others can add up to $5,000 a year in total.",
+      "Employers can give up to $2,500 of that. The money must go into funds that track U.S. stocks."
+     ],
+     "source": "IRS IR-2025-117, Dec. 2, 2025"
+    },
+    {
+     "type": "text",
+     "heading": "#4 HSA",
+     "big": "$4,500",
+     "body": [
+      "The limit with self-only health coverage. With family coverage, it's $9,000.",
+      "You need a high-deductible health plan: a deductible of at least $1,750 for self-only coverage in 2027."
+     ],
+     "source": "IRS Rev. Proc. 2026-24"
+    },
+    {
+     "type": "chart",
+     "heading": "2027 yearly limits",
+     "items": [
+      [
+       "401(k)",
+       25500,
+       "$25,500"
+      ],
+      [
+       "IRA",
+       7500,
+       "$7,500"
+      ],
+      [
+       "Trump Account",
+       5000,
+       "$5,000"
+      ],
+      [
+       "HSA (self-only)",
+       4500,
+       "$4,500"
+      ]
+     ],
+     "note": "For people under 50. Older savers can add more.",
+     "source": "IRS, 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "You don't need to hit any limit. Know the numbers, then start with what you can. Returns are not guaranteed."
+    }
+   ],
+   "caption": "How much can you put into a tax-advantaged account in 2027? Here are 4, ranked by the IRS yearly limit (for people under 50):\n\n1. 401(k): $25,500, up from $24,500. Only through an employer that offers one.\n2. IRA (traditional or Roth): $7,500, same as 2026. You can't put in more than you earned from work that year.\n3. Trump Account: $5,000 a year combined, for children under 18. Employers can give up to $2,500 of it.\n4. HSA: $4,500 with self-only coverage ($9,000 for family), if you have a high-deductible health plan.\n\nHypothetical: earn $3,000 at a summer job, and $3,000 is the most you could put in an IRA that year. You don't need to hit any limit. Starting small still counts. Save this for your first job.\n\nData: IRS IR-2026-136 (Nov. 12, 2026), IRS IRA contribution limits page, IRS IR-2025-117 on Trump Accounts, IRS Rev. Proc. 2026-24.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice. Returns are not guaranteed.\n\n#financialliteracy #investing #rothira #401k #moneytips",
+   "sources": [
+    {
+     "title": "401(k) limit increases to $25,500 for 2027, IRA limit remains $7,500 (IR-2026-136)",
+     "publisher": "IRS",
+     "url": "https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+     "date": "2026-11-12"
+    },
+    {
+     "title": "Retirement topics: IRA contribution limits",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+     "date": "2026-12-22"
+    },
+    {
+     "title": "Treasury, IRS issue guidance on Trump Accounts (IR-2025-117)",
+     "publisher": "IRS",
+     "url": "https://irs.gov/newsroom/treasury-irs-issue-guidance-on-trump-accounts-established-under-the-working-families-tax-cuts-notice-announces-upcoming-regulations",
+     "date": "2025-12-02"
+    },
+    {
+     "title": "Rev. Proc. 2026-24: 2027 inflation-adjusted amounts for HSAs",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+     "date": "2026-05-29"
+    }
+   ],
+   "recheck": "Trump Account limit is from Dec. 2025 guidance (IRS marks that page archival); confirm on irs.gov/trumpaccounts. Other limits are final IRS figures for 2027."
+  }
+ ]
+}
