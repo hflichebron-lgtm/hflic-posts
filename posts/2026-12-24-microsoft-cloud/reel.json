@@ -1,0 +1,119 @@
+{
+ "id": "microsoft-cloud",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Microsoft Cloud and AI strength drives first quarter results (FY27 Q1 press release)",
+   "publisher": "Microsoft Investor Relations",
+   "url": "https://microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast",
+   "date": "2026-10-28"
+  },
+  {
+   "title": "Form 8-K with FY27 Segments and Investor Metrics presentation",
+   "publisher": "Microsoft via SEC filing",
+   "url": "https://microsoft.gcs-web.com/static-files/6f77f14c-9bdd-49c1-bfa3-1dbe8d872424",
+   "date": "2026-09-02"
+  }
+ ],
+ "recheck": "None: quarter results were released Oct. 28, 2026. Next results are expected in late January 2027.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Microsoft results, Oct. 28, 2026",
+   "kicker": "Business breakdown",
+   "title": "Microsoft made $92.3B",
+   "highlight": "$92.3B",
+   "sub": "in 3 months. Xbox and Windows are the small part.",
+   "sub_html": "in 3 months. <b>Xbox and Windows</b> are the small part.",
+   "lines": [
+    {"voice": "heart", "say": "Microsoft made ninety two point three billion dollars in sales in three months.", "show": "Microsoft made $92.3 billion in sales in three months."},
+    {"voice": "michael", "say": "And Xbox and Windows are the small part.", "show": "And Xbox and Windows are the small part."}
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Where the $92.3B came from",
+   "items": [
+    ["Agents and Infra", 76.8, "$76.8B"],
+    ["Devices and Consumer", 15.5, "$15.5B"]
+   ],
+   "max": 85,
+   "source": "Microsoft, quarter ended Sept. 30, 2026",
+   "lines": [
+    {"voice": "heart", "say": "Microsoft now splits its business in two. One side brought in seventy six point eight billion.", "show": "Microsoft now splits its business in two. One side brought in $76.8 billion."},
+    {"voice": "michael", "say": "The other brought in fifteen point five billion.", "show": "The other brought in $15.5 billion."}
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "Agents and Infra",
+   "items": ["Azure cloud", "Microsoft 365", "GitHub"],
+   "cues": {"items": ["Azure", "Microsoft", "GitHub"]},
+   "source": "Microsoft segment guide, Sept. 2026",
+   "lines": [
+    {"voice": "michael", "say": "The big side sells to businesses. Azure cloud, Microsoft three sixty five, and GitHub.", "show": "The big side sells to businesses. Azure cloud, Microsoft 365, and GitHub."}
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Azure cloud sales",
+   "value": 48,
+   "prefix": "+",
+   "suffix": "%",
+   "label": "growth in one year",
+   "note": "Companies rent its computers to run AI",
+   "cues": {"value": "forty"},
+   "lines": [
+    {"voice": "heart", "say": "Azure grew forty eight percent in a year. Companies rent its computers to run A I.", "show": "Azure grew 48% in a year. Companies rent its computers to run AI."}
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "The side you know",
+   "items": ["Xbox", "Windows", "Search ads"],
+   "cues": {"items": ["Xbox", "Windows", "search"]},
+   "source": "Microsoft, quarter ended Sept. 30, 2026",
+   "lines": [
+    {"voice": "michael", "say": "Xbox, Windows and search ads are the side you know.", "show": "Xbox, Windows and search ads are the side you know."},
+    {"voice": "heart", "say": "Its sales fell three percent. Windows and devices fell twenty two percent.", "show": "Its sales fell 3%. Windows and devices fell 22%."}
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Profit",
+   "value": 40,
+   "prefix": "$",
+   "label": "kept per $100 of sales",
+   "note": "$36.6B profit on $92.3B in sales",
+   "cues": {"value": "forty"},
+   "lines": [
+    {"voice": "michael", "say": "And from every hundred dollars in sales, Microsoft kept about forty as profit.", "show": "And from every $100 in sales, Microsoft kept about $40 as profit."}
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "The products you see aren't always where the money is.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business breakdowns like this",
+   "source": "Data: Microsoft FY27 Q1 results, Oct. 28, 2026",
+   "lines": [
+    {"voice": "heart", "say": "Follow H Flick for more business breakdowns like this.", "show": "Follow HFLIC for more business breakdowns like this."},
+    {"voice": "michael", "say": "And send this to a friend who games on Xbox.", "show": "And send this to a friend who games on Xbox."}
+   ]
+  }
+ ]
+}

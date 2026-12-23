@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-24",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "turning-18-rules",
+   "date": "2026-12-24",
+   "day": "Thursday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "Turning 18 and financial independence",
+   "format": "Lessons before turning 18",
+   "folder": "posts/2026-12-24-turning-18-rules",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "CFPB, FTC, FINRA",
+     "kicker": "Turning 18",
+     "title": "Turning 18? Know these 3 money rules",
+     "sub": "Credit cards, gift accounts and your credit report."
+    },
+    {
+     "type": "text",
+     "heading": "Your own credit card",
+     "big": "Under 21?",
+     "body": [
+      "Card companies generally can't give you a card before 21 unless you can show you can pay on your own, like with income from a job.",
+      "The other way in: a co-signer over 21. They agree to pay if you don't."
+     ],
+     "source": "CFPB, Truth in Lending Act"
+    },
+    {
+     "type": "text",
+     "heading": "Gift money in a custodial account",
+     "big": "Ages 18 to 25",
+     "body": [
+      "If a parent opened a UGMA or UTMA account for you, the money already belongs to you.",
+      "At the age your state sets, generally 18 to 25, control moves to you. Then you decide how it's used."
+     ],
+     "source": "FINRA; Fidelity custodial account guide"
+    },
+    {
+     "type": "text",
+     "heading": "Check your credit report",
+     "big": "Free every week",
+     "body": [
+      "Equifax, Experian and TransUnion let you check your report free each week at AnnualCreditReport.com.",
+      "It's the only official site for free reports. Check for accounts you didn't open."
+     ],
+     "source": "FTC Consumer Advice"
+    },
+    {
+     "type": "end",
+     "takeaway": "At 18, your money choices become yours. Know the rules before you sign anything."
+    }
+   ],
+   "caption": "Turning 18 soon? A few money rules change, and some of them start at 18 while others depend on your age or your state.\n\nCredit cards: under the Truth in Lending Act, card companies generally can't give you a card before 21 unless you can show an independent ability to pay, like your own income, or someone over 21 co-signs. A co-signer agrees to pay if you don't.\n\nCustodial accounts: if a parent or relative opened a UGMA or UTMA account for you, the money already belongs to you. It transfers to you at the age of majority your state sets for these accounts, generally between 18 and 25. After that, you control it.\n\nCredit reports: Equifax, Experian and TransUnion let you check your credit report for free every week at AnnualCreditReport.com, the only site authorized to fill orders for free reports. Look for accounts you didn't open.\n\nData: CFPB, FTC, FINRA, Fidelity.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #turning18 #creditcards #creditreport #teenmoney",
+   "sources": [
+    {
+     "title": "Can a card issuer consider my age when deciding whether to issue a credit card to me?",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/ask-cfpb/can-a-card-issuer-consider-my-age-when-deciding-whether-to-issue-a-credit-card-to-me-en-20/",
+     "date": "modified 2024-09-06"
+    },
+    {
+     "title": "Free credit reports",
+     "publisher": "FTC Consumer Advice",
+     "url": "https://consumer.ftc.gov/articles/free-credit-reports",
+     "date": "accessed 2026-12-23"
+    },
+    {
+     "title": "Ways to invest for children",
+     "publisher": "FINRA",
+     "url": "https://www.finra.org/investors/insights/investing-children",
+     "date": "2026-06-30"
+    },
+    {
+     "title": "Custodial accounts for kids",
+     "publisher": "Fidelity",
+     "url": "https://www.fidelity.com/learning-center/personal-finance/custodial-account-for-kid",
+     "date": "2026-11-16"
+    }
+   ],
+   "recheck": "None before posting: these rules are standing law and policy."
+  }
+ ]
+}
