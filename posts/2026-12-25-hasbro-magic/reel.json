@@ -1,0 +1,204 @@
+{
+ "id": "hasbro-magic",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Hasbro Reports Third Quarter 2026 Financial Results (Form 8-K, Exhibit 99.1)",
+   "publisher": "Hasbro, Inc. via SEC EDGAR",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000046080/000004608026000058/exhibit991q32026.htm",
+   "date": "2026-10-20"
+  }
+ ],
+ "recheck": "None: quarter results were released Oct. 20, 2026. Hasbro's next results (fourth quarter) are expected in February 2027.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Hasbro results, Oct. 20, 2026",
+   "kicker": "Business breakdown",
+   "title": "Hasbro made $1.6B in 3 months",
+   "highlight": "$1.6B",
+   "sub": "Toys weren't the big earner.",
+   "sub_html": "Toys weren't the <b>big earner</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Unwrapped a Hasbro game today? Hasbro made one point six billion dollars in three months.",
+     "show": "Unwrapped a Hasbro game today? Hasbro made $1.6 billion in three months."
+    },
+    {
+     "voice": "michael",
+     "say": "But toys are not where most of its profit comes from.",
+     "show": "But toys are not where most of its profit comes from."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Sales by unit",
+   "items": [
+    [
+     "Toys and games",
+     828,
+     "$828M"
+    ],
+    [
+     "Gaming (Magic, digital)",
+     747,
+     "$747M"
+    ],
+    [
+     "Entertainment",
+     20,
+     "$20M"
+    ]
+   ],
+   "max": 900,
+   "source": "Hasbro Q3 2026, July to Sept.",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Toys and board games brought in eight hundred twenty eight million dollars.",
+     "show": "Toys and board games brought in $828 million."
+    },
+    {
+     "voice": "heart",
+     "say": "Its gaming unit was close behind at seven hundred forty seven million.",
+     "show": "Its gaming unit was close behind at $747 million."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Magic: The Gathering",
+   "value": 616,
+   "prefix": "$",
+   "suffix": "M",
+   "label": "in sales, in 3 months",
+   "note": "Up 34% from a year earlier",
+   "cues": {
+    "value": "six"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Most of that gaming money came from one card game: Magic: The Gathering.",
+     "show": "Most of that gaming money came from one card game: Magic: The Gathering."
+    },
+    {
+     "voice": "michael",
+     "say": "Magic sold six hundred sixteen million dollars, up thirty four percent.",
+     "show": "Magic sold $616 million, up 34%."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Profit by unit",
+   "items": [
+    [
+     "Gaming (Magic, digital)",
+     367,
+     "$367M"
+    ],
+    [
+     "Toys and games",
+     174,
+     "$174M"
+    ],
+    [
+     "Entertainment",
+     17,
+     "$17M"
+    ]
+   ],
+   "max": 420,
+   "source": "Hasbro Q3 2026, before company overhead",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Now look at profit. Gaming earned three hundred sixty seven million dollars.",
+     "show": "Now look at profit. Gaming earned $367 million."
+    },
+    {
+     "voice": "heart",
+     "say": "That's more than double the one hundred seventy four million from toys.",
+     "show": "That's more than double the $174 million from toys."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Profit per $1 of sales",
+   "value": 49,
+   "suffix": "¢",
+   "label": "kept by gaming",
+   "note": "Toys kept about 21¢",
+   "cues": {
+    "value": "forty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Gaming kept about forty nine cents of every dollar it sold.",
+     "show": "Gaming kept about 49 cents of every dollar it sold."
+    },
+    {
+     "voice": "michael",
+     "say": "Toys kept about twenty one cents.",
+     "show": "Toys kept about 21 cents."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "What Hasbro kept",
+   "value": 25,
+   "prefix": "$",
+   "label": "profit per $100 of sales",
+   "note": "Net earnings: $394.5M",
+   "cues": {
+    "value": "twenty"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "After all costs and taxes, Hasbro kept about twenty five dollars of every hundred.",
+     "show": "After all costs and taxes, Hasbro kept about $25 of every $100."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "The biggest sales line isn't always the biggest profit.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business breakdowns like this",
+   "source": "Data: Hasbro Q3 2026 results, SEC filing",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more business breakdowns like this.",
+     "show": "Follow HFLIC for more business breakdowns like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend who keeps buying Magic packs.",
+     "show": "And send this to the friend who keeps buying Magic packs."
+    }
+   ]
+  }
+ ]
+}

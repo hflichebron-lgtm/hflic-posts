@@ -1,0 +1,112 @@
+{
+ "date": "2026-12-25",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "surprise-400",
+   "date": "2026-12-25",
+   "day": "Friday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Everyday financial decisions",
+   "format": "Top 4",
+   "folder": "posts/2026-12-25-surprise-400",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "Federal Reserve, May 2026",
+     "kicker": "Emergency money",
+     "title": "How adults would pay a surprise $400 bill",
+     "sub": "The top 4 answers, ranked by share of U.S. adults in 2025."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Cash or equivalent",
+     "big": "63%",
+     "body": [
+      "That counts money in the bank, or a credit card paid in full at the next statement.",
+      "That share was unchanged from prior years."
+     ],
+     "source": "Federal Reserve SHED, 2025 data"
+    },
+    {
+     "type": "text",
+     "heading": "#2 Card, paid over time",
+     "big": "15%",
+     "body": [
+      "They would put it on a credit card and carry the balance.",
+      "A carried balance keeps building interest every month until it's paid off."
+     ],
+     "source": "Federal Reserve SHED, 2025 data"
+    },
+    {
+     "type": "text",
+     "heading": "#3 Can't pay now",
+     "big": "12%",
+     "body": [
+      "About 1 in 8 adults said they could not cover $400 at all.",
+      "That's down slightly from 13% in 2024."
+     ],
+     "source": "Federal Reserve SHED, 2025 data"
+    },
+    {
+     "type": "text",
+     "heading": "#4 Borrow from family or friends",
+     "big": "10%",
+     "body": [
+      "Others would sell something (7%) or use a bank loan or line of credit (3%).",
+      "People who couldn't use cash could pick more than one way."
+     ],
+     "source": "Federal Reserve SHED, 2025 data"
+    },
+    {
+     "type": "chart",
+     "heading": "Ways to pay $400",
+     "items": [
+      [
+       "Cash or equivalent",
+       63,
+       "63%"
+      ],
+      [
+       "Card, over time",
+       15,
+       "15%"
+      ],
+      [
+       "Couldn't pay",
+       12,
+       "12%"
+      ],
+      [
+       "Borrow from family",
+       10,
+       "10%"
+      ],
+      [
+       "Sell something",
+       7,
+       "7%"
+      ]
+     ],
+     "note": "Share of all U.S. adults. Other ways could overlap.",
+     "source": "Federal Reserve, May 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Only 37% of adults ages 18 to 29 had 3 months of expenses saved. A $400 cushion is a solid first goal."
+    }
+   ],
+   "caption": "Could you cover a surprise $400 bill with cash? In the Federal Reserve's latest survey of U.S. adults (2025 data), here's how people said they would pay:\n\n1. Cash or its equivalent: 63%. That counts money in the bank or a credit card paid in full at the next statement.\n2. A credit card, paid off over time: 15%.\n3. Couldn't pay right now: 12%, down from 13% in 2024.\n4. Borrow from friends or family: 10%.\n\nOnly 37% of adults ages 18 to 29 had enough saved to cover 3 months of expenses, compared with 55% of all adults. Holiday bills show up in January, so a small cushion helps. Save this and send it to a friend starting their first job.\n\nData: Federal Reserve, Economic Well-Being of U.S. Households in 2025 (May 2026). People who couldn't use cash could pick more than one other way.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #emergencyfund #moneytips #budgeting #personalfinance",
+   "sources": [
+    {
+     "title": "Economic Well-Being of U.S. Households in 2025: Savings and Investments",
+     "publisher": "Board of Governors of the Federal Reserve System",
+     "url": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm",
+     "date": "2026-05-13"
+    }
+   ],
+   "recheck": "None: survey results published May 13, 2026; next report expected May 2027."
+  }
+ ]
+}
