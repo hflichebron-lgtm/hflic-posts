@@ -1,0 +1,201 @@
+{
+ "id": "oracle-cloud",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Oracle Announces Strong Q2 Results Beating Revenue Guidance by Nearly $1 Billion",
+   "publisher": "Oracle Investor Relations",
+   "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion",
+   "date": "2026-12-14"
+  }
+ ],
+ "recheck": "None: quarter results were released Dec. 14, 2026. Oracle's next results are expected in March 2027.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Oracle results, Dec. 14, 2026",
+   "kicker": "Business breakdown",
+   "title": "Oracle made $22.1B in 3 months",
+   "highlight": "$22.1B",
+   "sub": "Then it spent even more.",
+   "sub_html": "Then it spent <b>even more</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Oracle made twenty two point one billion dollars in three months.",
+     "show": "Oracle made $22.1 billion in three months."
+    },
+    {
+     "voice": "michael",
+     "say": "Then it spent even more than that.",
+     "show": "Then it spent even more than that."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Cloud infrastructure sales",
+   "value": 146,
+   "suffix": "%",
+   "label": "growth from a year earlier",
+   "note": "$10.0B in 3 months",
+   "cues": {
+    "value": "one"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Its fastest growing business rents out computing power in the cloud.",
+     "show": "Its fastest growing business rents out computing power in the cloud."
+    },
+    {
+     "voice": "michael",
+     "say": "Those sales jumped one hundred forty six percent, to about ten billion dollars.",
+     "show": "Those sales jumped 146%, to about $10 billion."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Sales by business",
+   "items": [
+    [
+     "Cloud infrastructure",
+     10037,
+     "$10.0B"
+    ],
+    [
+     "Software licenses, support",
+     5637,
+     "$5.6B"
+    ],
+    [
+     "Cloud apps",
+     4291,
+     "$4.3B"
+    ]
+   ],
+   "max": 11000,
+   "source": "Oracle Q2 FY2027, Sept. to Nov. 2026",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Cloud is now almost two thirds of Oracle's sales.",
+     "show": "Cloud is now almost two-thirds of Oracle's sales."
+    },
+    {
+     "voice": "heart",
+     "say": "Its older software business shrank four percent.",
+     "show": "Its older software business shrank 4%."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Capital spending",
+   "value": 30.8,
+   "decimals": 1,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "in 3 months",
+   "note": "More than its $22.1B in sales",
+   "cues": {
+    "value": "thirty"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "To keep up, Oracle spent thirty point eight billion dollars on equipment and buildings.",
+     "show": "To keep up, Oracle spent $30.8 billion on equipment and buildings."
+    },
+    {
+     "voice": "michael",
+     "say": "That's more than all the money it brought in.",
+     "show": "That's more than all the money it brought in."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Free cash flow",
+   "value": 24.4,
+   "decimals": 1,
+   "prefix": "-$",
+   "suffix": "B",
+   "label": "cash left after that spending",
+   "note": "Net income was still $5.0B",
+   "cues": {
+    "value": "negative"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "So its free cash flow was negative twenty four point four billion dollars.",
+     "show": "So its free cash flow was negative $24.4 billion."
+    },
+    {
+     "voice": "heart",
+     "say": "On paper, it still made a profit of about five billion.",
+     "show": "On paper, it still made a profit of about $5 billion."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Signed contracts, not yet billed",
+   "value": 638,
+   "prefix": "$",
+   "suffix": "B",
+   "label": "remaining performance obligations",
+   "note": "Up $115B from a year earlier",
+   "cues": {
+    "value": "six"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Why spend so much? Oracle has six hundred thirty eight billion dollars in signed contracts.",
+     "show": "Why spend so much? Oracle has $638 billion in signed contracts."
+    },
+    {
+     "voice": "michael",
+     "say": "That's money customers agreed to pay over time.",
+     "show": "That's money customers agreed to pay over time."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Profit and cash are two different things.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More business breakdowns like this",
+   "source": "Data: Oracle Q2 FY2027 results, Dec. 14, 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more business breakdowns like this.",
+     "show": "Follow HFLIC for more business breakdowns like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend who thinks profit means cash in the bank.",
+     "show": "And send this to the friend who thinks profit means cash in the bank."
+    }
+   ]
+  }
+ ]
+}

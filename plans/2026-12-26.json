@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-26",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "card-interest-cost",
+   "date": "2026-12-26",
+   "day": "Saturday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "Banking and credit",
+   "format": "A surprising statistic explained with proper context",
+   "folder": "posts/2026-12-26-card-interest-cost",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "Federal Reserve, CFPB",
+     "kicker": "Banking and credit",
+     "title": "What 22% card interest really costs",
+     "sub": "How APR becomes a daily charge, and how to pay $0."
+    },
+    {
+     "type": "text",
+     "heading": "APR is charged daily",
+     "big": "0.061% a day",
+     "body": [
+      "The average card APR for accounts charged interest was 22.36% in the third quarter of 2026.",
+      "Many cards divide the APR by 365 to get a daily rate. Each day's interest is added to what you owe."
+     ],
+     "source": "Federal Reserve G.19, Dec. 7, 2026; CFPB"
+    },
+    {
+     "type": "text",
+     "heading": "Carry $1,000 for a year",
+     "big": "About $250",
+     "body": [
+      "Hypothetical: a $1,000 balance at 22.36%, interest added daily, no payments and no new charges.",
+      "One month costs about $19. A year costs about $250, more than 22.36% of $1,000, because you pay interest on interest."
+     ],
+     "source": "HFLIC calculation, rounded"
+    },
+    {
+     "type": "text",
+     "heading": "How to pay $0 interest",
+     "big": "Pay in full",
+     "body": [
+      "The grace period is the time between the end of your billing cycle and your due date.",
+      "Pay your full balance by the due date and you may owe no interest. Carry a balance and you lose the grace period."
+     ],
+     "source": "CFPB"
+    },
+    {
+     "type": "end",
+     "takeaway": "Only charge what you can pay off in full each month. Interest grows every day you wait."
+    }
+   ],
+   "caption": "The average credit card APR for accounts that were charged interest was 22.36% in the third quarter of 2026, according to the Federal Reserve. Many cards turn that yearly rate into a daily rate by dividing it by 365 (some use 360). That's about 0.061% a day, and each day's interest is added to your balance.\n\nHypothetical example: carry a $1,000 balance at 22.36% for a year with no payments and no new charges, and daily interest adds up to about $250. That's more than the $224 you'd get from 22.36% of $1,000, because you pay interest on interest. One month costs about $19.\n\nThe way out is the grace period, the time between the end of your billing cycle and your payment due date. Pay your full balance by the due date and you may not be charged interest on purchases. Carry a balance and you lose that grace period.\n\nData: Federal Reserve G.19 (Dec. 7, 2026), CFPB. Example rounded.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #creditcards #creditcarddebt #apr #moneytips",
+   "sources": [
+    {
+     "title": "Consumer Credit G.19",
+     "publisher": "Federal Reserve Board",
+     "url": "https://www.federalreserve.gov/releases/g19/20261207/g19.pdf",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "What is a \"daily periodic rate\" on a credit card?",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-card-apr-en-46/",
+     "date": "reviewed 2024-09-23"
+    },
+    {
+     "title": "What is a grace period?",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-en-47/",
+     "date": "reviewed 2026-11-20"
+    }
+   ],
+   "recheck": "None before posting: next G.19 release (with any new Q4 card rate) is in January 2027."
+  }
+ ]
+}
