@@ -1,0 +1,192 @@
+{
+ "id": "holiday-sales",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Mastercard SpendingPulse: U.S. Holiday Retail Sales Rise 5.7% Fueled by Strong Tech Spending",
+   "publisher": "Mastercard",
+   "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Holiday shoppers step up spending at a surprising pace despite some economic pressures",
+   "publisher": "Associated Press (via WCAX)",
+   "url": "https://www.wcax.com/2026/12/22/holiday-shoppers-step-up-spending-surprising-pace-despite-some-economic-pressures/",
+   "date": "2026-12-22"
+  }
+ ],
+ "recheck": "Mastercard measured Nov. 1 to Dec. 20, 2026. If Mastercard publishes a full-season update before posting, check that the figures still match.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "Mastercard SpendingPulse, Dec. 22, 2026",
+   "kicker": "Holiday money",
+   "title": "Holiday sales rose 5.7%",
+   "highlight": "5.7%",
+   "sub": "Online did most of the work.",
+   "sub_html": "<b>Online</b> did most of the work.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Americans spent five point seven percent more this holiday season than last year.",
+     "show": "Americans spent 5.7% more this holiday season than last year."
+    },
+    {
+     "voice": "michael",
+     "say": "Last year, holiday sales grew four point two percent.",
+     "show": "Last year, holiday sales grew 4.2%."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Holiday sales growth",
+   "items": [
+    [
+     "Online",
+     13.7,
+     "+13.7%"
+    ],
+    [
+     "In stores",
+     2.9,
+     "+2.9%"
+    ]
+   ],
+   "max": 16,
+   "source": "Mastercard SpendingPulse, Nov. 1 to Dec. 20 vs. 2025",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Online sales jumped thirteen point seven percent.",
+     "show": "Online sales jumped 13.7%."
+    },
+    {
+     "voice": "heart",
+     "say": "Sales in stores grew just two point nine percent.",
+     "show": "Sales in stores grew just 2.9%."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Growth by category",
+   "items": [
+    [
+     "Electronics, software",
+     18.4,
+     "+18.4%"
+    ],
+    [
+     "Restaurants",
+     6,
+     "+6%"
+    ],
+    [
+     "Clothing",
+     3,
+     "+3%"
+    ],
+    [
+     "Jewelry",
+     1,
+     "+1%"
+    ]
+   ],
+   "max": 21,
+   "source": "Mastercard SpendingPulse, Nov. 1 to Dec. 20",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "The fastest grower was electronics and software, up eighteen point four percent.",
+     "show": "The fastest grower was electronics and software, up 18.4%."
+    },
+    {
+     "voice": "michael",
+     "say": "Think video games and A I subscriptions. Clothing grew only three percent.",
+     "show": "Think video games and AI subscriptions. Clothing grew only 3%."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "The catch",
+   "value": 50,
+   "prefix": "",
+   "suffix": "%",
+   "label": "of the gain likely came from higher prices",
+   "note": "Rough estimate by Mastercard's chief economist, via AP",
+   "cues": {
+    "value": "half"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "These numbers are not adjusted for inflation.",
+     "show": "These numbers are not adjusted for inflation."
+    },
+    {
+     "voice": "heart",
+     "say": "Mastercard's chief economist estimated about half the gain came from higher prices.",
+     "show": "Mastercard's chief economist estimated about half the gain came from higher prices."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Found in 6 months",
+   "value": 3000,
+   "suffix": "",
+   "label": "fake online stores",
+   "note": "Recorded Future data, via Mastercard",
+   "cues": {
+    "value": "three"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Shopping online comes with a risk too.",
+     "show": "Shopping online comes with a risk too."
+    },
+    {
+     "voice": "heart",
+     "say": "Researchers spotted three thousand fake online stores in just six months.",
+     "show": "Researchers spotted 3,000 fake online stores in just six months."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Spending more doesn't always mean buying more. Prices went up too.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: Mastercard SpendingPulse, AP, Dec. 22, 2026",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "michael",
+     "say": "And send this to the friend who did all their shopping online.",
+     "show": "And send this to the friend who did all their shopping online."
+    }
+   ]
+  }
+ ]
+}

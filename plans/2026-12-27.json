@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-27",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "costly-scams",
+   "date": "2026-12-27",
+   "day": "Sunday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Financial protection and relationships",
+   "format": "Top 3",
+   "folder": "posts/2026-12-27-costly-scams",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "FTC data, 2026",
+     "kicker": "Scam alert",
+     "title": "The 3 scams that cost the most in 2025",
+     "sub": "Ranked by money people reported losing to the FTC. The groups can overlap."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Investment scams",
+     "big": "$7.9B",
+     "body": [
+      "That's about half of the $15.9 billion people reported losing to fraud in 2025.",
+      "The average loss was over $10,000. A promise of guaranteed returns is a red flag."
+     ],
+     "source": "FTC testimony, March 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#2 Imposter scams",
+     "big": "$3.5B",
+     "body": [
+      "Scammers pretend to be a bank, a company, the government or someone you know.",
+      "Nearly 1 in 3 fraud reports were imposter scams, the most reported type."
+     ],
+     "source": "FTC, June 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#3 Started on social media",
+     "big": "$2.1B",
+     "body": [
+      "Nearly 30% of people who lost money said the scam started on social media. Instagram ranked third for losses.",
+      "Shopping scams were the most reported. Over 40% of those who lost money ordered from an ad."
+     ],
+     "source": "FTC, April 2026"
+    },
+    {
+     "type": "chart",
+     "heading": "Reported losses, 2025",
+     "items": [
+      [
+       "Investment",
+       7.9,
+       "$7.9B"
+      ],
+      [
+       "Imposter",
+       3.5,
+       "$3.5B"
+      ],
+      [
+       "Social media",
+       2.1,
+       "$2.1B"
+      ]
+     ],
+     "note": "Social media is where a scam starts, so it overlaps the other two.",
+     "source": "FTC, 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Never send money to someone you only know online. Report scams at ReportFraud.ftc.gov."
+    }
+   ],
+   "caption": "People in the U.S. reported losing $15.9 billion to fraud in 2025, up from $12.5 billion in 2024, according to the FTC. Here are the 3 scam types with the biggest reported losses:\n\n1. Investment scams: $7.9 billion, about half of all losses. The average loss was over $10,000.\n2. Imposter scams: $3.5 billion. Scammers pretend to be a bank, a company, the government or someone you know. Nearly 1 in 3 fraud reports were imposter scams.\n3. Scams that started on social media: $2.1 billion. Nearly 30% of people who lost money said it started there, and Instagram ranked third for losses.\n\nThese groups overlap, since social media is where a scam starts, not a scam type. Never send money or crypto to someone you've only met online. Save this and send it to a friend who shops from ads.\n\nData: FTC Consumer Sentinel data for 2025 (FTC testimony, Mar. 2026; FTC releases, Apr. and June 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #scamalert #fraudprevention #onlinesafety #moneytips",
+   "sources": [
+    {
+     "title": "Prepared Statement of the Federal Trade Commission on the Rising Scam Economy (Joint Economic Committee)",
+     "publisher": "Federal Trade Commission",
+     "url": "https://www.ftc.gov/system/files/ftc_gov/pdf/ftc-testimony-jec-hearing-on-the-rising-scam-economy.pdf",
+     "date": "2026-03-25"
+    },
+    {
+     "title": "FTC Data Show People Reported Losing $3.5 Billion to Imposter Scams in 2025",
+     "publisher": "Federal Trade Commission",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025",
+     "date": "2026-06-15"
+    },
+    {
+     "title": "New FTC Data Show People Have Lost Billions to Social Media Scams",
+     "publisher": "Federal Trade Commission",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2026/04/new-ftc-data-show-people-have-lost-billions-social-media-scams",
+     "date": "2026-04-27"
+    },
+    {
+     "title": "New FTC Data Show a Big Jump in Reported Losses to Fraud to $12.5 Billion in 2024",
+     "publisher": "Federal Trade Commission",
+     "url": "https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024",
+     "date": "2025-03-10"
+    }
+   ],
+   "recheck": "None: 2025 FTC figures published Mar. to June 2026; 2026 full-year data expected around March 2027."
+  }
+ ]
+}
