@@ -1,6 +1,6 @@
 Americans filed 513,508 applications to start a business in November 2026, up 2.5% from October, according to the U.S. Census Bureau. Retail led with 91,819 applications, followed by professional services (78,854), construction (47,433) and other services (40,552).
 
-Most new businesses stay small. Only 143,993 applications, about 28%, were "high-propensity," meaning they look likely to grow into businesses with payroll. The Census Bureau projects about 27,360 of November's applications will become employer businesses within a year, roughly 1 in 19. That's an estimate, not a count.
+Most don't look likely to hire. Only 143,993 applications, about 28%, were "high-propensity," meaning they look likely to grow into businesses with payroll. The Census Bureau projects about 27,360 of November's applications will become employer businesses within a year, roughly 1 in 19. That's an estimate, not a count.
 
 Each application is a request for an EIN, a tax ID for a business. The IRS gives EINs for free and warns that you never have to pay a website for one.
 
