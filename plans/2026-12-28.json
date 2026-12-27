@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-28",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "workforce-pell",
+   "date": "2026-12-28",
+   "day": "Monday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "College and career economics",
+   "format": "What an economic change means for students",
+   "folder": "posts/2026-12-28-workforce-pell",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "CRS, U.S. Dept. of Education",
+     "kicker": "College and career economics",
+     "title": "Pell Grants now pay for short job training",
+     "sub": "What it covers and who can use it."
+    },
+    {
+     "type": "text",
+     "heading": "What changed",
+     "big": "8 to 15 weeks",
+     "body": [
+      "Since July 1, 2026, Pell Grants can cover job-training programs with 150 to 599 clock hours, over 8 to under 15 weeks.",
+      "The first approved program was a 14-week EMT course at Iowa Central Community College."
+     ],
+     "source": "CRS, June 23, 2026; U.S. Dept. of Education, Aug. 2026"
+    },
+    {
+     "type": "text",
+     "heading": "Programs must prove it",
+     "big": "70% and 70%",
+     "body": [
+      "At least 70% of students must finish, and at least 70% must get a job in the field.",
+      "Graduates' added earnings must at least cover tuition and fees. Governors pick the high-demand fields."
+     ],
+     "source": "Congressional Research Service, June 23, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "What you could get",
+     "big": "$3,081",
+     "body": [
+      "Awards are a share of the full $7,395 Pell Grant for 2026 to 27, based on program hours.",
+      "Example: an 11-week, 375-hour program comes to $3,081.25. You still need financial need."
+     ],
+     "source": "CRS example, rounded"
+    },
+    {
+     "type": "end",
+     "takeaway": "Looking at EMT, welding or trucking? File the FAFSA and ask if the program is Workforce Pell approved."
+    }
+   ],
+   "caption": "Since July 1, 2026, federal Pell Grants can pay for short job-training programs, not just college degrees. Workforce Pell covers programs with at least 150 and under 600 clock hours of instruction, lasting 8 to under 15 weeks. The first approved program was a 14-week EMT course at Iowa Central Community College.\n\nPrograms have to prove they work. The Congressional Research Service says at least 70% of students must finish and at least 70% must get jobs in the field. Graduates' added earnings must at least equal the program's published tuition and fees, and governors decide which fields count as high-demand.\n\nAwards are a prorated share of the full $7,395 Pell Grant for 2026 to 27. In a CRS example, an 11-week, 375-hour program comes to $3,081.25. Students still need financial need, so file the FAFSA and ask the school whether its program is approved.\n\nData: Congressional Research Service (June 23, 2026), U.S. Department of Education, AP.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #pellgrant #fafsa #careertraining #studentaid",
+   "sources": [
+    {
+     "title": "Workforce Pell Grants (IF13253)",
+     "publisher": "Congressional Research Service (via EveryCRSReport)",
+     "url": "https://www.everycrsreport.com/reports/IF13253.html",
+     "date": "2026-06-23"
+    },
+    {
+     "title": "U.S. Department of Education Issues Final Rule to Create New Workforce Pell Grant Program",
+     "publisher": "U.S. Department of Education",
+     "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-issues-final-rule-create-new-workforce-pell-grant-program",
+     "date": "2026-05-18"
+    },
+    {
+     "title": "U.S. Department of Education Approves Nation's First Workforce Pell Grant Program in Iowa",
+     "publisher": "U.S. Department of Education",
+     "url": "https://www.ed.gov/about/news/press-release/us-department-of-education-approves-nations-first-workforce-pell-grant-program-iowa",
+     "date": "2026-08-04"
+    },
+    {
+     "title": "Students see openings to afford short-term job training with Pell Grant expansion",
+     "publisher": "Associated Press (via PBS NewsHour)",
+     "url": "https://www.pbs.org/newshour/education/students-see-openings-to-afford-short-term-job-training-with-pell-grant-expansion",
+     "date": "2026-08-31"
+    }
+   ],
+   "recheck": "$7,395 is the 2026 to 27 maximum Pell Grant. If the Education Department announces the 2027 to 28 maximum before posting, update slide 4 and the caption."
+  }
+ ]
+}

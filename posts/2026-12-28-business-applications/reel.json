@@ -1,0 +1,192 @@
+{
+ "id": "business-applications",
+ "handle": "@hflic.hebron",
+ "theme": {
+  "NAVY": "#07090F",
+  "NAVY_2": "#101B30",
+  "CREAM": "#F4F6F9",
+  "INK": "#07090F",
+  "MINT": "#74AA80",
+  "GREEN_DARK": "#2F6A85",
+  "MUTED_DARK": "#8FA3B8",
+  "MUTED_LIGHT": "#5B6575",
+  "RULE_LIGHT": "#D8DEE6",
+  "FILL_DARK": "linear-gradient(90deg, #74AA80, #558CA7)",
+  "FILL_LIGHT": "linear-gradient(90deg, #74AA80, #558CA7)"
+ },
+ "speed": 1.15,
+ "sources": [
+  {
+   "title": "Business Formation Statistics, November 2026 (CB26-200)",
+   "publisher": "U.S. Census Bureau",
+   "url": "https://www.census.gov/econ/bfs/pdf/bfs_current.pdf",
+   "date": "2026-12-11"
+  },
+  {
+   "title": "Get an employer identification number",
+   "publisher": "IRS",
+   "url": "https://www.irs.gov/businesses/small-businesses-self-employed/get-an-employer-identification-number",
+   "date": "reviewed 2026-12-23"
+  }
+ ],
+ "recheck": "None before posting: the next Business Formation Statistics release (December data) is Jan. 13, 2027.",
+ "scenes": [
+  {
+   "layout": "hook",
+   "badge": "U.S. Census Bureau, Dec. 11, 2026",
+   "kicker": "Starting a business",
+   "title": "513,508 new business applications",
+   "highlight": "513,508",
+   "sub": "In one month.",
+   "sub_html": "In <b>one month</b>.",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "In November, Americans filed more than five hundred thirteen thousand applications to start a business.",
+     "show": "In November, Americans filed 513,508 applications to start a business."
+    },
+    {
+     "voice": "michael",
+     "say": "That's up two point five percent from October.",
+     "show": "That's up 2.5% from October."
+    }
+   ]
+  },
+  {
+   "layout": "bars",
+   "heading": "Applications by industry",
+   "items": [
+    [
+     "Retail",
+     91819,
+     "91,819"
+    ],
+    [
+     "Professional services",
+     78854,
+     "78,854"
+    ],
+    [
+     "Construction",
+     47433,
+     "47,433"
+    ],
+    [
+     "Other services",
+     40552,
+     "40,552"
+    ]
+   ],
+   "max": 100000,
+   "source": "U.S. Census Bureau, Nov. 2026, seasonally adjusted",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Retail led with about ninety two thousand. Think online shops.",
+     "show": "Retail led with about 92,000. Think online shops."
+    },
+    {
+     "voice": "heart",
+     "say": "Next came professional services, like consulting and design.",
+     "show": "Next came professional services, like consulting and design."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Likely to hire",
+   "value": 28,
+   "prefix": "",
+   "suffix": "%",
+   "label": "look likely to grow into businesses with payroll",
+   "note": "143,993 high-propensity applications, Census",
+   "cues": {
+    "value": "28%"
+   },
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "But most are solo projects.",
+     "show": "But most are solo projects."
+    },
+    {
+     "voice": "michael",
+     "say": "Only about twenty eight percent look likely to ever pay employees.",
+     "show": "Only about 28% look likely to ever pay employees."
+    }
+   ]
+  },
+  {
+   "layout": "stat",
+   "kicker": "Census projection",
+   "value": 27360,
+   "prefix": "",
+   "suffix": "",
+   "label": "projected to become employer businesses within a year",
+   "note": "Estimate for November applications",
+   "cues": {
+    "value": "27,360"
+   },
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "The Census Bureau projects about twenty seven thousand will become employer businesses within a year.",
+     "show": "The Census Bureau projects about 27,360 will become employer businesses within a year."
+    },
+    {
+     "voice": "heart",
+     "say": "That's roughly one in nineteen.",
+     "show": "That's roughly 1 in 19."
+    }
+   ]
+  },
+  {
+   "layout": "text",
+   "heading": "What counts as an application",
+   "items": [
+    "A request for an EIN",
+    "A tax ID for a business",
+    "Free from the IRS"
+   ],
+   "cues": {
+    "items": [
+     "EIN",
+     "tax",
+     "free"
+    ]
+   },
+   "source": "Census definitions; IRS",
+   "lines": [
+    {
+     "voice": "heart",
+     "say": "Each application is a request for an E I N, a tax I D for a business.",
+     "show": "Each application is a request for an EIN, a tax ID for a business."
+    },
+    {
+     "voice": "michael",
+     "say": "Getting one from the I R S is free. Never pay a website for it.",
+     "show": "Getting one from the IRS is free. Never pay a website for it."
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "takeaway": "Starting is easy. Growing is the hard part. An EIN is always free.",
+   "follow": "Follow @hflic.hebron",
+   "sub": "More money facts like this",
+   "source": "Data: U.S. Census Bureau, Dec. 11, 2026; IRS",
+   "lines": [
+    {
+     "voice": "michael",
+     "say": "Follow H Flick for more money facts like this.",
+     "show": "Follow HFLIC for more money facts like this."
+    },
+    {
+     "voice": "heart",
+     "say": "And send this to the friend with a business idea.",
+     "show": "And send this to the friend with a business idea."
+    }
+   ]
+  }
+ ]
+}
