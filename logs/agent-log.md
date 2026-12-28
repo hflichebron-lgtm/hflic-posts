@@ -1,2 +1,3 @@
 # HFLIC agent log
 - 2026-12-27: clip editor, playbook and rights list set up. Editor tested on scratch footage only; no real clip made yet because the workspace can't reach the footage sites.
+- 2026-12-28 (make run): made the Dec 29 slideshow (4 money numbers going up on Jan. 1) and the Dec 30 slideshow (52-week savings challenge). No clips made, so the 9:00 AM slots on Dec 29 and Dec 30 are empty: the workspace network refused every footage site tried (commons.wikimedia.org, upload.wikimedia.org, www.senate.gov, www.banking.senate.gov, www.commerce.senate.gov, www.federalreserve.gov, www.sec.gov, www.whitehouse.gov, home.treasury.gov). To fix it, those domains have to be allowed in the network settings (claude.ai, Settings > Capabilities).

@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-29",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "jan-1-changes",
+   "date": "2026-12-29",
+   "day": "Tuesday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Economic policy and global events",
+   "format": "Top 4",
+   "folder": "posts/2026-12-29-jan-1-changes",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "IRS, SSA, State of Michigan",
+     "kicker": "New for 2027",
+     "title": "4 money numbers going up on Jan. 1",
+     "sub": "Selected U.S. figures, ranked by percent increase from 2026 to 2027."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Michigan's minimum wage",
+     "big": "$13.73 to $15",
+     "body": [
+      "Up 9.2%, the biggest statewide raise on Jan. 1. In all, 16 states raise their minimum wage that day.",
+      "Texas isn't one of them. It stays at the federal $7.25."
+     ],
+     "source": "State of Michigan, Dec. 2026; Economic Policy Institute"
+    },
+    {
+     "type": "text",
+     "heading": "#2 One Social Security credit",
+     "big": "$1,890 to $1,970",
+     "body": [
+      "Up 4.2%. That's how much you have to earn at work to get one credit. The limit is 4 a year.",
+      "You need 40 credits for retirement benefits, and a teen job counts if it pays into Social Security."
+     ],
+     "source": "Social Security Administration, 2027 fact sheet"
+    },
+    {
+     "type": "text",
+     "heading": "#3 Social Security checks",
+     "big": "$2,095 to $2,170",
+     "body": [
+      "Up 3.6%. That's the average monthly check for a retired worker, so a grandparent may see it.",
+      "The raise follows inflation. Prices were up 3.7% in the year ending November."
+     ],
+     "source": "SSA, 2027 fact sheet; BLS, Dec. 10, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#4 The standard deduction",
+     "big": "$16,100 to $16,600",
+     "body": [
+      "Up 3.1% for single filers. It's the part of your income the IRS doesn't tax.",
+      "This is for money you earn in 2027. The tax return you file this spring still uses $16,100."
+     ],
+     "source": "IRS, Nov. 5, 2026"
+    },
+    {
+     "type": "chart",
+     "heading": "Percent increase, 2027",
+     "items": [
+      [
+       "Michigan minimum wage",
+       9.2,
+       "9.2%"
+      ],
+      [
+       "Social Security credit",
+       4.2,
+       "4.2%"
+      ],
+      [
+       "Social Security checks",
+       3.6,
+       "3.6%"
+      ],
+      [
+       "Standard deduction",
+       3.1,
+       "3.1%"
+      ]
+     ],
+     "note": "For comparison, prices rose 3.7% in the 12 months ending November 2026.",
+     "source": "State of Michigan, SSA, IRS, BLS"
+    },
+    {
+     "type": "end",
+     "takeaway": "Got a job? Check your first 2027 paycheck to see if your hourly pay or withholding changed."
+    }
+   ],
+   "caption": "New year, new numbers. Here are 4 that go up on Jan. 1, 2027, ranked by percent increase:\n\n1. Michigan's minimum wage: $13.73 to $15.00 an hour, up 9.2%. It's the biggest of 16 statewide raises that day. Texas stays at the federal $7.25.\n2. Earnings for one Social Security credit: $1,890 to $1,970, up 4.2%. You can earn up to 4 credits a year and need 40 for retirement benefits.\n3. Social Security checks: up 3.6%. The average retired worker goes from $2,095 to $2,170 a month.\n4. Standard deduction for single filers: $16,100 to $16,600, up 3.1%. It covers money you earn in 2027, so the return you file in early 2027 still uses $16,100. If a parent claims you, your limit can be lower.\n\nFor comparison, prices rose 3.7% in the 12 months ending November. Save this for your first 2027 paycheck.\n\nData: State of Michigan (Dec. 3, 2026), Economic Policy Institute, SSA 2027 fact sheet, IRS (Nov. 5, 2026), BLS (Dec. 10, 2026).\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #minimumwage #taxes #socialsecurity #moneytips",
+   "sources": [
+    {
+     "title": "Michigan minimum wage set to increase on Jan. 1, 2027",
+     "publisher": "Michigan Department of Labor and Economic Opportunity",
+     "url": "https://www.michigan.gov/leo/news/2026/12/03/michigan-minimum-wage-set-to-increase-on-jan-2027",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Which states are raising the minimum wage in 2027? (Economic Policy Institute data)",
+     "publisher": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/personal-finance/banking/article/which-states-are-raising-the-minimum-wage-in-2027-see-the-full-list-103000775.html",
+     "date": "2026-12-11"
+    },
+    {
+     "title": "2027 Social Security Changes fact sheet",
+     "publisher": "Social Security Administration",
+     "url": "https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+     "date": "2026-10"
+    },
+    {
+     "title": "Social Security credits",
+     "publisher": "Social Security Administration",
+     "url": "https://www.ssa.gov/benefits/retirement/planner/credits.html",
+     "date": "2026"
+    },
+    {
+     "title": "IRS releases tax inflation adjustments for tax year 2027 (IR-2026-133)",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+     "date": "2026-11-05"
+    },
+    {
+     "title": "Publication 505 (2026), standard deduction $16,100 single",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/publications/p505",
+     "date": "2026"
+    },
+    {
+     "title": "Rev. Proc. 2026-35, section 3.15 (dependent limit)",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf",
+     "date": "2026-11"
+    },
+    {
+     "title": "Consumer Price Index, November 2026",
+     "publisher": "Bureau of Labor Statistics",
+     "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+     "date": "2026-12-10"
+    }
+   ],
+   "recheck": "None expected: all four 2027 figures are final and take effect Jan. 1, 2027. Next CPI release is in January 2027."
+  }
+ ]
+}

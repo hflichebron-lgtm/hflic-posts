@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-30",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "52-week-savings",
+   "date": "2026-12-30",
+   "day": "Wednesday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "Everyday financial decisions",
+   "format": "Step-by-step guide",
+   "folder": "posts/2026-12-30-52-week-savings",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "Start Jan. 1",
+     "kicker": "New Year money goal",
+     "title": "Save $1,378 in 2027, starting with $1",
+     "sub": "The 52-week challenge, and two ways to make it easier."
+    },
+    {
+     "type": "text",
+     "heading": "How it works",
+     "big": "$1 to $52",
+     "body": [
+      "Save $1 in week 1, $2 in week 2, then a dollar more every week until you hit $52.",
+      "The total is $1,378. The catch: the last 4 weeks cost $202, right when holiday spending hits."
+     ],
+     "source": "HFLIC math: 1 + 2 + ... + 52 = 1,378"
+    },
+    {
+     "type": "text",
+     "heading": "Flip it, or make it flat",
+     "big": "$26.50 a week",
+     "body": [
+      "Flip it: start at $52 and drop a dollar each week. After 26 weeks you'd have $1,027, and the last 4 weeks cost just $10.",
+      "Or save the same $26.50 every week. Same $1,378, and it's easier to plan around a paycheck."
+     ],
+     "source": "HFLIC math, before interest"
+    },
+    {
+     "type": "text",
+     "heading": "Make it automatic",
+     "big": "63%",
+     "body": [
+      "That's the share of U.S. adults in a Fidelity survey considering a money resolution for 2027. Saving more was the top pick.",
+      "Set a recurring transfer on payday, or ask your employer to split your direct deposit."
+     ],
+     "source": "Fidelity, Nov. 30, 2026; CFPB"
+    },
+    {
+     "type": "end",
+     "takeaway": "Pick your version today. Even $5 a week adds up to $260 by the end of 2027."
+    }
+   ],
+   "caption": "Want a money goal for 2027 that starts with a single dollar? In the 52-week challenge you save $1 in week 1, $2 in week 2, and so on up to $52 in week 52. That adds up to $1,378.\n\nThe hard part is the end: the last 4 weeks take $202, right around the holidays. Two fixes:\n\n1. Flip it. Start with $52 and go down a dollar a week. You'd have $1,027 after 26 weeks, and the last 4 weeks take only $10.\n2. Make it flat. Save $26.50 every week and you end up with the same $1,378.\n\nIn Fidelity's survey, 63% of U.S. adults are considering a money resolution for 2027, and saving more is the top one. Make yours automatic with a recurring transfer or a split direct deposit, but watch your checking balance so you don't get hit with an overdraft fee. Where you keep it matters too: the average savings account paid 0.43% in December, while some online accounts pay 4% or more. Rates can change anytime.\n\nSend this to a friend and do it together.\n\nData: Fidelity Financial Resolutions Study (Nov. 30, 2026; 3,009 adults), CFPB, FDIC national rate via FRED (Dec. 2026), Bankrate (Dec. 28, 2026). Math by HFLIC, before interest.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #savingschallenge #savingmoney #newyeargoals #moneytips",
+   "sources": [
+    {
+     "title": "What is the 52-week savings challenge?",
+     "publisher": "Chase",
+     "url": "https://www.chase.com/personal/banking/education/budgeting-saving/52-week-savings-challenge",
+     "date": ""
+    },
+    {
+     "title": "18th Annual Financial Resolutions Study",
+     "publisher": "Fidelity Investments",
+     "url": "https://newsroom.fidelity.com/pressreleases/fidelity-s-18th-annual-financial-resolutions-study--americans-enter-2027-with-bigger-goals--greater-/s/1456e0cb-535b-4acb-bebf-fc4604003115",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "An essential guide to building an emergency fund",
+     "publisher": "Consumer Financial Protection Bureau",
+     "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+     "date": "2026"
+    },
+    {
+     "title": "National Rate: Savings (SNDR), December 2026: 0.43%",
+     "publisher": "FDIC via FRED",
+     "url": "https://fred.stlouisfed.org/series/SNDR",
+     "date": "2026-12-21"
+    },
+    {
+     "title": "Best high-yield savings accounts, December 2026",
+     "publisher": "Bankrate",
+     "url": "https://www.bankrate.com/banking/savings/best-high-yield-interests-savings-accounts/",
+     "date": "2026-12-28"
+    }
+   ],
+   "recheck": "None: the math doesn't change. The 0.43% FDIC national savings rate is the December 2026 figure; the next update comes in January 2027. Check that some online savings accounts still pay 4% or more."
+  }
+ ]
+}
