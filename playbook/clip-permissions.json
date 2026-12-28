@@ -1,0 +1,6 @@
+{
+  "about": "Shows and people who gave HFLIC permission to post clips. Only Tommy adds rows. Set granted to true only after a written yes or a published policy that allows reposting.",
+  "permissions": [
+    {"id": "example", "granted": false, "show": "Example Podcast", "contact": "", "date": "", "allows": "clips up to 60 seconds on Instagram with credit", "proof": "email or policy link", "footage": "where to download it"}
+  ]
+}

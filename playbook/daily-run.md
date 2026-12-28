@@ -1,5 +1,7 @@
 # HFLIC nightly content run
 
+> Since 2026-12-27 reels follow playbook/clip-run.md (real speakers on camera, no AI voices). This file still covers the 7 AM slideshow, uploading and the queue. Ignore its reel steps, Step 0 and Step 6.
+
 Set up 2026-11-09. This file is the instruction set for the nightly run that makes tomorrow's two Instagram posts. The run happens in Tommy's HFLIC chat (the Claude session that has push access to this repo), triggered by a scheduled reminder each evening. Scheduled cloud tasks can't push to GitHub on their own, which is why content is made here and the cloud tasks only post.
 
 ## The schedule (Instagram only, America/Chicago)
