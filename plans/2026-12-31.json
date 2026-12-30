@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-31",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "biggest-ipos",
+   "date": "2026-12-31",
+   "day": "Thursday",
+   "slot": "7:00 AM",
+   "type": "Top list",
+   "topic": "Investing and wealth building",
+   "format": "Top 4",
+   "folder": "posts/2026-12-31-biggest-ipos",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "2026 in numbers",
+     "kicker": "Ranked by money raised",
+     "title": "The 4 biggest U.S. IPOs of 2026",
+     "sub": "An IPO is when a company first sells shares to the public. This year's U.S. IPOs raised a record $230.3 billion."
+    },
+    {
+     "type": "text",
+     "heading": "#1 Anthropic",
+     "big": "$81.3 billion",
+     "body": [
+      "The AI company behind Claude went public in November. It's the largest U.S. IPO ever by money raised.",
+      "IPO price: $83. First-day close: $97.17. Close on Dec. 23: $152.91."
+     ],
+     "source": "Renaissance Capital; 24/7 Wall St., Dec. 24, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#2 SpaceX",
+     "big": "$75 billion",
+     "body": [
+      "The rocket and satellite company set the record in June. Anthropic broke it about five months later.",
+      "IPO price: $135. First-day close: $160.95. Close on Dec. 23: $154.91."
+     ],
+     "source": "Renaissance Capital; 24/7 Wall St., Dec. 24, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#3 SK hynix",
+     "big": "$26.5 billion",
+     "body": [
+      "This memory chip maker already traded in South Korea. July was its U.S. debut.",
+      "IPO price: $149. First-day close: $168.01. Close on Dec. 23: $127.49, or 14% below the IPO price."
+     ],
+     "source": "Renaissance Capital; 24/7 Wall St., Dec. 24, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "#4 Cerebras",
+     "big": "$5.55 billion",
+     "body": [
+      "The AI chip maker went public in May at $185 a share. It closed the first day at $311.07, up 68%.",
+      "By Dec. 23 it was at $130.30. Anyone who bought at that first close was down 58%."
+     ],
+     "source": "Renaissance Capital; 24/7 Wall St., Dec. 24, 2026"
+    },
+    {
+     "type": "chart",
+     "heading": "Money raised",
+     "items": [
+      [
+       "Anthropic",
+       81.34,
+       "$81.3B"
+      ],
+      [
+       "SpaceX",
+       75.0,
+       "$75.0B"
+      ],
+      [
+       "SK hynix",
+       26.507,
+       "$26.5B"
+      ],
+      [
+       "Cerebras",
+       5.55,
+       "$5.55B"
+      ]
+     ],
+     "note": "The top 3 raised about 79% of the year's total.",
+     "source": "Renaissance Capital, Dec. 2026"
+    },
+    {
+     "type": "end",
+     "takeaway": "Most people can only buy after trading starts. That price can be far from the IPO price."
+    }
+   ],
+   "caption": "The 4 biggest U.S. IPOs of 2026, ranked by money raised:\n\n1. Anthropic: $81.3 billion (November)\n2. SpaceX: $75 billion (June)\n3. SK hynix: $26.5 billion (July). It already traded in South Korea, so this was its U.S. debut.\n4. Cerebras: $5.55 billion (May)\n\nAn IPO is the first time a company sells shares to the public. By Dec. 18, 125 companies had done it on U.S. exchanges this year and raised a record $230.3 billion. The top 3 brought in about 79% of that.\n\nBig doesn't mean safe. By the Dec. 23 close, two of these four traded above their IPO price and two traded below it. Cerebras closed its first day at $311.07 and was at $130.30 on Dec. 23, a 58% drop.\n\nThe SEC's Investor.gov also points out that most IPO shares usually go to big institutions and wealthy clients. Most people can only buy once trading starts, often at a different price.\n\nSend this to a friend who follows the stock market.\n\nData: Renaissance Capital (Dec. 2026; counts companies worth $50 million or more, and deal sizes leave out extra shares sold later), 24/7 Wall St. (prices at the Dec. 23, 2026 close), Investor.gov.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice. Returns are not guaranteed.\n\n#financialliteracy #ipo #stockmarket #investing101 #businessnews",
+   "sources": [
+    {
+     "title": "Largest U.S. IPOs by deal size",
+     "publisher": "Renaissance Capital",
+     "url": "https://www.renaissancecapital.com/IPO-Center/Stats/Largest-US-IPOs",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "2026 US IPO Market Review (125 IPOs, $230.3 billion)",
+     "publisher": "Renaissance Capital",
+     "url": "https://www.renaissancecapital.com/review/2026USReview_Public.pdf",
+     "date": "2026-12-18"
+    },
+    {
+     "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing (offer prices, Dec. 23 closes)",
+     "publisher": "24/7 Wall St.",
+     "url": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing/",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "Biggest Tech IPOs of 2026 (first-day closes)",
+     "publisher": "FourWeekMBA",
+     "url": "https://fourweekmba.com/biggest-tech-ipos-2026/",
+     "date": "2026-12"
+    },
+    {
+     "title": "The Year Of The Biggest IPO Ever (SK hynix already listed in South Korea)",
+     "publisher": "Stocktwits",
+     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-anthropic-and-bending-spoons-how-2026-s-biggest-ip-os-are-performing-on-stocktwits/cNdkupoRaJ7",
+     "date": "2026-12-24"
+    },
+    {
+     "title": "ANT stock price history",
+     "publisher": "Stock Analysis",
+     "url": "https://stockanalysis.com/stocks/ant/history/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "SPCX historical prices",
+     "publisher": "Quiver Quantitative",
+     "url": "https://www.quiverquant.com/stock/SPCX/historical-prices/",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "CBRS price history",
+     "publisher": "VCP Scanner",
+     "url": "https://vcpscanner.com/stock/cbrs/price-history",
+     "date": "2026-12-29"
+    },
+    {
+     "title": "Updated Investor Bulletin: Investing in an IPO",
+     "publisher": "SEC Investor.gov",
+     "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17",
+     "date": ""
+    }
+   ],
+   "recheck": "Prices are dated Dec. 23, 2026, so later moves don't make them wrong. Check only that no larger U.S. IPO priced on Dec. 29 or 30, 2026."
+  }
+ ]
+}
