@@ -1,0 +1,93 @@
+{
+ "date": "2027-01-01",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "w4-first-job",
+   "date": "2027-01-01",
+   "day": "Friday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "First jobs and paychecks",
+   "format": "What a form does, with a worked example",
+   "folder": "posts/2027-01-01-w4-first-job",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "IRS, 2027 rules",
+     "kicker": "First jobs",
+     "title": "New job in 2027? This form changes your paycheck.",
+     "sub": "What the W-4 does, and who can check the \"Exempt\" box."
+    },
+    {
+     "type": "text",
+     "heading": "What it does",
+     "big": "Form W-4",
+     "body": [
+      "You fill it out when you start a job. It tells your employer how much federal income tax to take from each paycheck.",
+      "Don't turn one in? You're treated as single with no adjustments."
+     ],
+     "source": "IRS Form W-4 and Publication 15, 2027"
+    },
+    {
+     "type": "text",
+     "heading": "Taxed like a full year",
+     "big": "$29 a week",
+     "body": [
+      "Hypothetical: Sam earns $600 a week for 10 weeks. Withholding assumes that lasts all year, so about $29 comes out each week.",
+      "If that $6,000 is Sam's only income, it's under the $16,600 standard deduction. Sam owes $0 in federal income tax and can file to get the $290 back."
+     ],
+     "source": "Hypothetical example. IRS Publication 15-T, 2027; IRS, Nov. 5, 2026"
+    },
+    {
+     "type": "text",
+     "heading": "The \"Exempt\" box",
+     "big": "2 conditions",
+     "body": [
+      "Check it only if you had no federal income tax liability in 2026 and expect none in 2027. Being a student isn't enough.",
+      "It lasts one year. Claimed it in 2026? Turn in a new W-4 by Feb. 15. Social Security and Medicare still come out."
+     ],
+     "source": "IRS Form W-4, 2027; Publication 505"
+    },
+    {
+     "type": "end",
+     "takeaway": "Read your W-4 before you sign it. Then check your first pay stub to see what came out."
+    }
+   ],
+   "caption": "Starting a job in 2027? One of the first forms you'll get is the W-4. It tells your employer how much federal income tax to take out of each paycheck. If you don't turn one in, you're treated as single with no adjustments.\n\nHere's why a short job can get taxed too much. Say Sam makes $600 a week for 10 weeks. Withholding works as if that pay lasts all year, so about $29 comes out each week, or $290 total. But if that $6,000 in wages is Sam's only income for 2027, it's below the $16,600 standard deduction and the federal income tax is $0. Sam can get the $290 back by filing a tax return.\n\nThe W-4 also has an \"Exempt from withholding\" box. You can check it only if you had no federal income tax liability in 2026 and expect none in 2027. Students don't qualify automatically, and interest or investment income can change the answer if a parent claims you. If you check it and turn out to owe, you could face a tax bill and penalties. It lasts one year, so if you claimed it in 2026, your employer needs a new W-4 by Feb. 15.\n\nSocial Security and Medicare (7.65%) still come out either way.\n\nSave this for your next first day.\n\nData: IRS Form W-4 (2027), Publication 15 (2027), Publication 15-T (2027), Publication 505 (2026), IRS tax year 2027 adjustments. Sam is a hypothetical example.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #firstjob #w4 #paycheck #taxes",
+   "sources": [
+    {
+     "title": "Form W-4 (2027), Employee's Withholding Certificate",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/pub/irs-pdf/fw4.pdf",
+     "date": "2026-12"
+    },
+    {
+     "title": "Publication 15 (2027), Employer's Tax Guide",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/pub/irs-pdf/p15.pdf",
+     "date": "2026-12"
+    },
+    {
+     "title": "Publication 15-T (2027), Federal Income Tax Withholding Methods (weekly single table, $600 to $610: $29)",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/publications/p15t",
+     "date": "2026-12"
+    },
+    {
+     "title": "Publication 505 (2026), Tax Withholding and Estimated Tax (exemption rules, students, dependents)",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/publications/p505",
+     "date": "2026"
+    },
+    {
+     "title": "IRS releases tax inflation adjustments for tax year 2027 (standard deduction $16,600 single)",
+     "publisher": "IRS",
+     "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+     "date": "2026-11-05"
+    }
+   ],
+   "recheck": "None expected: the 2027 Form W-4, withholding tables and standard deduction are final."
+  }
+ ]
+}
