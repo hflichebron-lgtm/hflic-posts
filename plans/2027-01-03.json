@@ -1,0 +1,87 @@
+{
+ "date": "2027-01-03",
+ "handle": "@hflic.hebron",
+ "posts": [
+  {
+   "id": "gym-cost-per-visit",
+   "date": "2027-01-03",
+   "day": "Sunday",
+   "slot": "7:00 AM",
+   "type": "Lesson",
+   "topic": "Consumer behavior",
+   "format": "A study explained, with a worked example",
+   "folder": "posts/2027-01-03-gym-cost-per-visit",
+   "slides": [
+    {
+     "type": "cover",
+     "badge": "New Year money",
+     "kicker": "Consumer behavior",
+     "title": "Joining a gym this January? Do this math first.",
+     "sub": "In one study, monthly members paid over $17 a visit. A 10-visit pass cost $10 a visit."
+    },
+    {
+     "type": "text",
+     "heading": "What the study found",
+     "big": "4.3 visits a month",
+     "body": [
+      "Economists tracked 7,752 members at three U.S. clubs. People on plans over $70 a month went about 4.3 times, so each visit cost more than $17.",
+      "A 10-visit pass cost $10 a visit. The authors' main explanation: people overestimate how often they'll go."
+     ],
+     "source": "DellaVigna and Malmendier, American Economic Review, 2006 (1997 to 2001 data)"
+    },
+    {
+     "type": "text",
+     "heading": "Find your cost per visit",
+     "big": "$3.64 or $29.08",
+     "body": [
+      "Hypothetical gym: $25 a month plus a $49 annual fee is $349 a year.",
+      "Go 8 times a month and you pay $3.64 a visit. Go once a month and the same plan costs $29.08 a visit."
+     ],
+     "source": "Hypothetical example. $349 divided by 96 visits or 12 visits"
+    },
+    {
+     "type": "text",
+     "heading": "Before you sign",
+     "big": "Ask 3 things",
+     "body": [
+      "What's the total for a year, fees included? Does it renew on its own? How exactly do I cancel?",
+      "In Texas, you can cancel until midnight of the third business day after you sign, with written notice by certified mail."
+     ],
+     "source": "FTC Consumer Alert, Aug. 2025; Texas Occupations Code 702.304"
+    },
+    {
+     "type": "end",
+     "takeaway": "Divide the yearly cost by the visits you'll really make. A visit pass may cost less."
+    }
+   ],
+   "caption": "Thinking about joining a gym this January? Look at what you'd really pay per visit first.\n\nEconomists tracked 7,752 members at three U.S. health clubs from 1997 to 2001. People on monthly plans that cost over $70 went about 4.3 times a month. That worked out to more than $17 a visit, even though the clubs sold 10-visit passes at $10 a visit. The researchers' main explanation is overconfidence: people expected to go more, and to cancel sooner, than they did.\n\nTry the math on your own plan. A hypothetical $25 a month gym with a $49 annual fee costs $349 a year. Go twice a week (about 8 visits a month) and that's $3.64 a visit. Go once a month and it's $29.08.\n\nBefore you sign, ask for the total cost for a year, whether it renews on its own, and exactly how you cancel. In Texas, you can back out of a gym contract until midnight of the third business day after you sign, by sending written notice by certified mail. Other states have their own rules.\n\nSend this to your gym partner.\n\nData: DellaVigna and Malmendier, \"Paying Not to Go to the Gym,\" American Economic Review, 2006. FTC Consumer Alert, Aug. 22, 2025. Texas Occupations Code 702.304. The $25 gym is a hypothetical example.\n\nFollow @hflic.hebron for a new money lesson every day.\n\nEducation only, not financial advice.\n\n#financialliteracy #gymmembership #newyear #budgeting #moneytips",
+   "sources": [
+    {
+     "title": "Paying Not to Go to the Gym (abstract)",
+     "publisher": "American Economic Review, via RePEc",
+     "url": "https://ideas.repec.org/a/aea/aecrev/v96y2006i3p694-719.html",
+     "date": "2006-06"
+    },
+    {
+     "title": "Paying Not to Go to the Gym (full paper: data period, three clubs, pass prices)",
+     "publisher": "DellaVigna and Malmendier, UC Berkeley",
+     "url": "https://eml.berkeley.edu/%7Eulrike/Papers/gym.pdf",
+     "date": "2006-06"
+    },
+    {
+     "title": "LA Fitness made it difficult for people to cancel gym memberships, FTC says (what to check before you sign up)",
+     "publisher": "FTC Consumer Advice",
+     "url": "https://www.consumer.ftc.gov/consumer-alerts/2025/08/la-fitness-made-it-difficult-people-cancel-gym-memberships-ftc-says",
+     "date": "2025-08-22"
+    },
+    {
+     "title": "Texas Occupations Code Section 702.304, Notice of Cancellation",
+     "publisher": "Texas Public Law",
+     "url": "https://texas.public.law/statutes/tex._occ._code_section_702.304",
+     "date": "2027-01-01 (retrieved)"
+    }
+   ],
+   "recheck": "None expected: the study is published and dated on the slide, the gym prices are hypothetical, and the Texas cancellation rule is current law."
+  }
+ ]
+}

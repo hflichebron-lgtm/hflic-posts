@@ -1,72 +1,90 @@
 # HFLIC Social Playbook
 
-Updated: November 30, 2026. Covers December 1 to 31, 2026. Instagram only.
+Updated: January 1, 2027. Covers January 1 to 31, 2027. Instagram only. Slots: 7:00 AM slideshow, 9:00 AM clip of a real speaker (playbook/clip-run.md).
 
 ## What's working for HFLIC (last 30 days, Windsor)
 
-- Company reels win by a wide margin. Reach for the top reels: Costco 475, teen spending 249, Chipotle 196, Netflix 195, Roblox 159, Nvidia 156, Amazon 139.
-- Reels on general topics (Fed, card debt, Thanksgiving dinner, travel, trade) mostly reached 47 to 79 people.
-- Slideshows reached 36 to 123 people. The best ones were early lessons and career lists. Since Nov 16, slideshows have been stuck between 50 and 83.
-- Saves and shares are almost zero: 1 save in 30 days (the Amazon reel) and 2 shares (the Costco and Roblox reels). Reach slid in the last week of November (29 to 69).
-- What to do about it: use every company-reel slot the rotation allows. That's 2 for Business models plus 2 for Technology and business in any 7 days. Open with the company name and one big number. End with a reason to save (a checklist or a number to remember) and someone to send it to.
+- Company reels still reached the most people: Labubu 232, Micron 148, Lululemon 101, Disney 87, Nike 82, Microsoft 77. Other reels reached 47 to 69.
+- Slideshows reached 35 to 72. Best: turning-18 money rules 72, the surprise $400 bill 71, November jobs report 71, what a new car costs 70, first bank account 64, costliest scams 63.
+- Weakest: the last four slideshows (Dec 29 to Jan 1) reached 35 to 49. Two are only 1 or 2 days old, so their numbers can still grow.
+- Saves and shares are close to zero: 3 saves (2 on Micron, 1 on Microsoft), 0 shares, 1 comment in 30 days.
+- No clip has gone out yet. The workspace network refuses every allowed footage site, so there has been no 9:00 AM post since Dec 28. Until those domains are allowed in Settings > Capabilities, the slideshow is the only daily post.
+- What to do: put companies and brands students know into the slideshows while there are no clips. Use a life moment (turning 18, first car, first account) or a surprising number on slide 1. Give people one thing to save and one person to send it to.
+
+## Clips: what to look for
+
+- People students already know (see clip-run.md) saying one clear thing about AI and jobs, rates, prices or starting a business.
+- Good January openings: the Fed press conference on Jan 27 and any Senate committee hearings on banking, AI or jobs.
+- The first 2 seconds must be the strongest line. Show name, role and date on screen.
+- Instagram treats a repost with only a border, subtitles or a credit as unoriginal. Added context that gives new information counts as a real edit, so the sourced context lines are required.
 
 ## Instagram this month
 
-- Ranking still runs on watch time, likes and sends. Sends matter most for reaching people who don't follow HFLIC.
-- Creators could no longer link Reels into a series after Oct 28, 2026. Number related Reels in the hook ("Part 2") instead.
-- Instagram is testing long horizontal videos up to 90 minutes with some U.S. creators, and it launched an Apple TV app on Oct 23, 2026. Neither changes our format, so keep Reels vertical and under 60 seconds.
-- "Your Algorithm" lets viewers pick the topic categories they see in Reels and Explore. A clear niche (money and business for students) helps HFLIC show up when people pick those topics.
-- Instagram Plus ($3.99 a month) adds Story features. We don't need it.
-- Unchanged rules: max 5 hashtags, keywords in the caption and on slide 1, label realistic AI voices, original graphics and scripts only.
+- Since Dec 2, 2026, realistic AI images posted without a label aren't recommended to new people, and repeat cases can affect the whole profile. Our graphics are plain designs, and there are no AI voices or faces.
+- Since April 30, 2026, the originality rules for reels also cover photos and carousels. Accounts that mostly post unoriginal work lose recommendations.
+- From February 2027, U.S. teens 13 to 17 get a default two-hour daily limit across Instagram and Facebook, and most features are blocked from midnight to 6 AM. School Mode mutes most notifications from 8 AM to 3 PM. Our 7:00 AM post lands before that window.
+- Adam Mosseri said on Dec 18 that there is no secret list of banned words and that "link in bio" doesn't limit reach.
+- Unchanged: up to 5 hashtags, keywords in the caption and on slide 1.
 
 ## Hooks and formats
 
-- "[Company] made $X in 3 months. Here's how." This has been our best performer.
-- "[Number] of your [thing] goes to [surprise]." Example: "AWS is less than a quarter of Amazon's sales but 63% of its profit."
-- End-of-year "2026 in numbers" series: label the Reels Part 1, Part 2 and so on in the hook.
-- Christmas countdown money facts in the last 2 weeks.
-- Top lists with one shocking number on slide 1.
+- "[Brand] made $X in 3 months. Here's how."
+- "Do this math first" with one worked example students can copy.
+- "[Number] of your [thing] goes to [surprise]."
+- Top lists with the ranking rule on slide 1.
+- Alternate Lesson and Top list each day.
 
-## Topic calendar (dates to confirm before building)
+## Student questions to answer
 
-- Dec 2 to 4 Reel: a company reel (rotation allows from Dec 2).
-- Dec 4 Lesson or Reel: November jobs report (BLS, 8:30 AM ET). Confirm the date on the BLS release schedule.
-- Dec 8 to 9 Lesson: what the Fed decides on Dec 9 and what a rate change does to card and loan rates (Federal Reserve).
-- Dec 10 Reel: November CPI, "what $20 buys now" (BLS). Confirm the date.
-- Mid-December Reels, on company earnings: Costco, Nike, FedEx and Micron usually report in December. Confirm each date with the company's investor relations page.
-- Dec 15 Lesson: FAFSA for 2027 to 28 and state aid deadlines, including Texas (StudentAid.gov).
-- Dec 18 to 24: holiday money. Gift budgets, returns and return windows (FTC), and gift card tips (FTC or CFPB).
-- Dec 26 to 31: "2026 in numbers" series, plus New Year money goals (one Lesson and one Top list).
-- Dec 31 or Jan 1: what changes Jan 1, 2027. Minimum wages, the $25,500 401(k) limit and the $7,500 IRA limit (IRS).
+- Do I have to file taxes if I only worked part time?
+- How do I get money for college, and when are the deadlines?
+- Will AI take the job I'm studying for?
+- Should I buy or keep a car while I'm in school?
+- How do I start credit at 18 without getting into debt?
+
+## Topic calendar (confirm each date before building)
+
+- Jan 3 Slideshow: gym membership cost per visit (Consumer behavior). Made.
+- Jan 4 to 7 Slideshows: a brand story (Business models), building credit at 18 (Banking and credit), a refund or scam topic (Financial protection).
+- Jan 9 Slideshow: December jobs report, out Jan 8, 8:30 AM ET (BLS) (The economy).
+- Jan 14 Slideshow: December CPI, out Jan 13, 8:30 AM ET (BLS) (The economy).
+- Jan 15 to 17 Slideshow: how a bank makes money. JPMorgan, Wells Fargo, Citigroup and Morgan Stanley report Jan 14 and Bank of America Jan 15 (Business models).
+- Jan 18 to 20 Slideshow: filing a first tax return and IRS Free File. The IRS hadn't announced the 2027 opening day as of Dec 5, so check irs.gov (First jobs).
+- Jan 22 Slideshow: Netflix results, due Jan 21 after the close (Technology and business).
+- Jan 24 to 26 Slideshow: FAFSA and Texas state aid deadlines, checked at StudentAid.gov and the Texas Higher Education Coordinating Board (College economics).
+- Jan 28 Clip or slideshow: the Fed's Jan 26 to 27 decision (The economy).
+- Late January: start on the Super Bowl, which falls on Valentine's Day, Feb 14, 2027. Ad prices or date costs (Consumer behavior).
+- Fill the gaps with Entrepreneurship, Investing, Turning 18, Everyday decisions and Economic policy. No range more than twice in 7 days.
 
 ## Newest verified data (with release dates)
 
-- Black Friday 2026: $13.1B online, up 11.1%. Store visits down 2.2% (Adobe and PassBy via Reuters, Nov 28). Cyber Monday forecast: $15.1B, with $1.09B of it buy now, pay later (Adobe, Nov 25).
-- Household spending 2025: $81,905 a year. Housing $27,790, transportation $13,492, food $10,633 (BLS, Oct 29).
-- Pay by education 2025: bachelor's $1,578 a week, high school diploma $966 (BLS, Sept 2026).
-- Buy now, pay later: 16% of adults used it in 2025, 22% of those 18 to 29. 26% of users paid late (Federal Reserve SHED, May 2026).
-- Uninsured in 2025: 26.7 million people, or 7.9% (Census, Sept 15).
-- 2027 limits: 401(k) $25,500, IRA $7,500 (IRS, Nov 12). Top state minimum wages Jan 1, 2027: Washington $17.73, Connecticut $17.48, California $17.40, Rhode Island $17.00.
-- Trump Accounts: $1,000 pilot deposit for children born 2025 to 2028. 4M+ children signed up by Mar 31 (IRS).
-- Company quarters already posted: Meta, Amazon, Alphabet, Shopify, Target, Walmart, Nvidia, Netflix, Apple, Spotify, Roblox, Chipotle. Don't repeat any of these within 8 weeks.
+- Jobs, November 2026: payrolls down 6,000, unemployment 4.0%, ages 16 to 19 at 13.5%, average hourly pay up 3.0% in a year (BLS, Dec 4).
+- Prices: up 3.7% from November 2025 to November 2026 (BLS).
+- Fed rate: 4% to 4.25% after the Dec 9 increase (Federal Reserve).
+- 2027 limits: 401(k) $25,500, IRA $7,500 (IRS, Nov 12). Standard deduction $16,600 for single filers (IRS, Nov 5).
+- Average credit card rate on accounts charged interest: 22.36% in the third quarter of 2026 (Federal Reserve).
+- Reported fraud losses in 2025: $15.9 billion (FTC).
+- Companies posted since Dec 1, not to be repeated within 8 weeks: Google, Starbucks, Duolingo, Disney, Lululemon, Adobe, Nike, Micron, Pop Mart, Chick-fil-A, Olive Garden, Microsoft, Hasbro, Oracle.
 
 ## Avoid
 
-- Two company reels from the same range within the 7-day limit.
-- General economy reels without a person-sized hook ("what this does to your $20").
-- Data from news write-ups when the official release is reachable. If only news is reachable, cite two outlets and the original publisher.
-- Any number we can't source. Political takes on tariffs, Trump Accounts, tax law or the Fed: explain the facts and don't pick sides.
+- AI voices, avatars and faceless reels. An empty 9:00 AM slot is better.
+- General economy posts without a person-sized example.
+- Any number we can't source, and any buy or sell advice.
+- Taking sides on tariffs, taxes, the Fed or AI rules.
 
 ## Sources
 
-- Windsor.ai Instagram data for @hflic.hebron (last 30 days, pulled Nov 29, 2026)
-- https://metricool.com/instagram-news/
-- https://www.socialmediaexaminer.com/instagram-plus-stories-features-user-controlled-algorithms-and-episodic-reels-what-marketers-need-to-know/
-- https://thecompanychronicle.com/story/adobe-black-friday-online-13-1-billion-up-11-percent-november-28-2026
-- https://business.adobe.com/resources/holiday-shopping-report.html
-- https://www.bls.gov/news.release/archives/cesan_10292026.htm
-- https://www.bls.gov/careeroutlook/2026/data-on-display/education-pays.htm
-- https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-credit.htm
-- https://www.census.gov/library/publications/2026/demo/p60-291.html
-- https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500
-- https://www.irs.gov/trumpaccounts
+- Windsor.ai Instagram data for @hflic.hebron, last 30 days, pulled Jan 1, 2027
+- https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
+- https://creators.instagram.com/blog/rewarding-original-creators-on-instagram
+- https://keywordseverywhere.com/news/instagram-algorithm-updates/
+- https://www.igeeksblog.com/meta-teen-two-hour-limit-instagram-facebook/
+- https://www.bls.gov/schedule/2027/01_sched_list.htm
+- https://www.bls.gov/news.Release/empsit.htm
+- https://jorgai.com/blog/q4-2026-earnings-season-january-14-2027
+- https://kalkine.com/news/announcements/netflix-q4-2026-earnings-date-set-for-january-21
+- https://findfreetaxhelp.com/2027-filing-season/
+- https://thriveinmarkets.com/calendar/dates/fomc-2027/
+- https://www.aol.com/articles/super-bowl-lxi-feb-14-170600490.html
+- Prices, rates, limits and fraud losses: sources listed on the matching rows of the HFLIC Post Queue
